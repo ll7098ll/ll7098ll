@@ -1,0 +1,120 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="52%" stop-color="#111B36"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 70) rotate(35) scale(460 280)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 240) rotate(-25) scale(420 260)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="80" y1="90" x2="540" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#6366F1"/>
+      <stop offset="70%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="320" rx="22"/>
+    </clipPath>
+    <style>
+      .f-sans { font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+      @keyframes pulseSoft {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      @keyframes orbitSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pulse { animation: pulseSoft 3.6s ease-in-out infinite; }
+      .orbit { transform-origin: 995px 158px; animation: orbitSpin 28s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect width="1200" height="320" fill="url(#glowRight)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)"/>
+
+    <!-- Right-side Geometric Orbital Graphic -->
+    <g opacity="0.92">
+      <circle cx="995" cy="158" r="108" stroke="#6366F1" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <circle cx="995" cy="158" r="76" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+      <circle cx="995" cy="158" r="44" fill="#1E293B" fill-opacity="0.7" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.5"/>
+      <!-- Center Atom/Cube Emblem -->
+      <path d="M995 135 L1015 147 L1015 169 L995 181 L975 169 L975 147 Z" fill="#6366F1" fill-opacity="0.25" stroke="#93C5FD" stroke-width="2"/>
+      <path d="M995 135 L995 158 L1015 147 M995 158 L975 147 M995 158 L995 181" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- Orbiting Nodes -->
+      <g class="orbit">
+        <circle cx="995" cy="50" r="6" fill="#38BDF8"/>
+        <circle cx="1071" cy="158" r="5" fill="#10B981"/>
+        <circle cx="995" cy="266" r="5.5" fill="#F59E0B"/>
+        <circle cx="919" cy="158" r="5" fill="#A855F7"/>
+      </g>
+
+      <!-- Floating Stat Chips on Right -->
+      <rect x="822" y="42" width="126" height="32" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="885" y="62" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="700" class="f-mono">3D WebGL Labs</text>
+
+      <rect x="1038" y="64" width="126" height="32" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#10B981" stroke-opacity="0.45"/>
+      <text x="1101" y="84" text-anchor="middle" fill="#D1FAE5" font-size="12" font-weight="700" class="f-mono">AI Courseware</text>
+
+      <rect x="818" y="236" width="136" height="32" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#A855F7" stroke-opacity="0.45"/>
+      <text x="886" y="256" text-anchor="middle" fill="#F3E8FF" font-size="12" font-weight="700" class="f-mono">Agent Pipelines</text>
+
+      <rect x="1030" y="246" width="132" height="32" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#F59E0B" stroke-opacity="0.45"/>
+      <text x="1096" y="266" text-anchor="middle" fill="#FEF3C7" font-size="12" font-weight="700" class="f-mono">19+ Public Repos</text>
+    </g>
+
+    <!-- Left Content Block -->
+    <g transform="translate(64, 52)">
+      <!-- Status Pill -->
+      <rect x="0" y="0" width="296" height="30" rx="15" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <circle cx="18" cy="15" r="4.5" fill="#10B981" class="pulse"/>
+      <text x="32" y="19.5" fill="#BAE6FD" font-size="12" font-weight="600" class="f-mono">EDTECH ARCHITECT · AI AGENT BUILDER</text>
+
+      <!-- Main Handle -->
+      <text x="0" y="88" fill="url(#titleGrad)" font-size="54" font-weight="800" letter-spacing="-1.5" class="f-sans">ll7098ll</text>
+
+      <!-- Korean Tagline -->
+      <text x="2" y="130" fill="#E2E8F0" font-size="20" font-weight="700" class="f-sans">교육과정 연구 · 3D 가상 실험실 · 문해력 코스웨어 · AI 자동화 도구</text>
+      <text x="2" y="158" fill="#94A3B8" font-size="14.5" font-weight="500" class="f-sans">교실에서 바로 살아 움직이는 인터랙티브 학습 경험과 자율형 AI 에이전트 시스템을 설계합니다.</text>
+
+      <!-- 4 Domain Badges -->
+      <g transform="translate(0, 186)">
+        <rect x="0" y="0" width="166" height="36" rx="10" fill="#1E3A8A" fill-opacity="0.55" stroke="#60A5FA" stroke-opacity="0.55"/>
+        <text x="83" y="23" text-anchor="middle" fill="#DBEAFE" font-size="13" font-weight="700" class="f-sans">📚 교육과정 · 문해력</text>
+
+        <rect x="178" y="0" width="170" height="36" rx="10" fill="#064E3B" fill-opacity="0.55" stroke="#34D399" stroke-opacity="0.55"/>
+        <text x="263" y="23" text-anchor="middle" fill="#D1FAE5" font-size="13" font-weight="700" class="f-sans">🧪 3D 과학·지리 실험</text>
+
+        <rect x="360" y="0" width="162" height="36" rx="10" fill="#78350F" fill-opacity="0.55" stroke="#FBBF24" stroke-opacity="0.55"/>
+        <text x="441" y="23" text-anchor="middle" fill="#FEF3C7" font-size="13" font-weight="700" class="f-sans">🎮 시뮬레이션·게임</text>
+
+        <rect x="534" y="0" width="164" height="36" rx="10" fill="#4C1D95" fill-opacity="0.55" stroke="#C084FC" stroke-opacity="0.55"/>
+        <text x="616" y="23" text-anchor="middle" fill="#F3E8FF" font-size="13" font-weight="700" class="f-sans">🤖 AI 에이전트·툴</text>
+      </g>
+    </g>
+
+    <!-- Crisp Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="21.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+</svg>
