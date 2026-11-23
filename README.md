@@ -127,7 +127,7 @@
 
 <div align="center">
 
-[![Tech Stack Icons](https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,python,nodejs,firebase,html,css,git,githubactions&perline=7)](https://skillicons.dev)
+[![Tech Stack Icons](https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,python,nodejs,firebase,html,css,git,githubactions&perline=7&theme=light)](https://skillicons.dev)
 
 <br/>
 
