@@ -23,7 +23,7 @@
   <!-- Central Hub -->
   <rect x="440" y="24" width="320" height="72" rx="16" fill="url(#hubGradLight)"/>
   <text x="600" y="55" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="800" class="f-sans">ll7098ll · EdTech &amp; AI Lab</text>
-  <text x="600" y="79" text-anchor="middle" fill="#E0E7FF" font-size="12" font-weight="600" class="f-mono">4 Core Domains · 19+ Open Projects</text>
+  <text x="600" y="79" text-anchor="middle" fill="#E0E7FF" font-size="12" font-weight="600" class="f-mono">4 Core Domains · 20+ Open Projects</text>
 
   <!-- Connecting Curved Bezier Branches -->
   <path d="M510 96 C510 132, 165 112, 165 156" stroke="#3B82F6" stroke-width="2" stroke-opacity="0.7" fill="none"/>
@@ -132,7 +132,7 @@
     <rect x="0" y="0" width="270" height="5" rx="2.5" fill="#7C3AED"/>
     <rect x="20" y="22" width="40" height="40" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
     <path d="M40 31 L43 39 L51 42 L43 45 L40 53 L37 45 L29 42 L37 39 Z" fill="#7C3AED"/>
-    <text x="72" y="39" fill="#7C3AED" font-size="11" font-weight="700" class="f-mono">PILLAR 04 · 4+ REPOS</text>
+    <text x="72" y="39" fill="#7C3AED" font-size="11" font-weight="700" class="f-mono">PILLAR 04 · 5 REPOS</text>
     <text x="72" y="59" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">AI 에이전트 · 도구</text>
     <text x="20" y="88" fill="#64748B" font-size="12.5" class="f-sans">자율 코딩·UI 디자인·모션·개인정보 보호</text>
 
@@ -140,9 +140,10 @@
     <text x="30" y="123" fill="#5B21B6" font-size="11.5" font-weight="700" class="f-mono">specforge</text>
     <text x="240" y="123" text-anchor="end" fill="#7C3AED" font-size="10.8" font-weight="700" class="f-sans">자율 소프트웨어 팩토리</text>
 
-    <rect x="20" y="138" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="155" fill="#5B21B6" font-size="11.5" font-weight="700" class="f-mono">prompt-studio</text>
-    <text x="240" y="155" text-anchor="end" fill="#475569" font-size="10.8" class="f-sans">UI 조립·토큰 편집기</text>
+    <rect x="20" y="138" width="110" height="26" rx="7" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="75" y="155" text-anchor="middle" fill="#5B21B6" font-size="11" font-weight="700" class="f-mono">modu-studio</text>
+    <rect x="140" y="138" width="110" height="26" rx="7" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="195" y="155" text-anchor="middle" fill="#5B21B6" font-size="10.5" font-weight="700" class="f-mono">prompt-studio</text>
 
     <rect x="20" y="170" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
     <text x="30" y="187" fill="#5B21B6" font-size="11.2" font-weight="700" class="f-mono">face-blur-desktop</text>
