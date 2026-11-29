@@ -7,7 +7,7 @@
 [![Curriculum & Literacy](https://img.shields.io/badge/📚_교육과정_·_문해력-5_Projects-2563EB?style=for-the-badge)](#-교육과정--문해력--코스웨어)
 [![3D Virtual Labs](https://img.shields.io/badge/🧪_3D_과학·지리_실험실-7_Projects-059669?style=for-the-badge)](#-과학--지리--사회-인터랙티브-실험실)
 [![Simulations & Games](https://img.shields.io/badge/🎮_체험형_시뮬레이션-3_Projects-D97706?style=for-the-badge)](#-체험형-시뮬레이션--에듀게임)
-[![AI & Dev Tools](https://img.shields.io/badge/🤖_AI_·_개발_도구-4_Projects-7C3AED?style=for-the-badge)](#-ai-에이전트--개발--데스크톱-도구)
+[![AI & Dev Tools](https://img.shields.io/badge/🤖_AI_·_개발_도구-5_Projects-7C3AED?style=for-the-badge)](#-ai-에이전트--개발--데스크톱-도구)
 
 </div>
 
@@ -78,7 +78,7 @@
 | :--- | :--- | :--- |
 | 📖 [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 읽기 · 쓰기 · 교사 검토 · 운영 통합 | ![HTML5](https://img.shields.io/badge/Courseware-초1~6-2563EB?style=flat-square) |
 | 🧭 [**math-learning-atlas-kr**](https://github.com/ll7098ll/math-learning-atlas-kr) | 2022 개정 초·중·고 수학 성취기준 435개 분석 및 개념 연결 연구 · [**웹 포털 ↗**](https://ll7098ll.github.io/math-learning-atlas-kr/) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 📘 [**literacy-textbook**](https://github.com/ll7098ll/literacy-textbook) | 초등 6학년 문해력 교과서 「읽고 생각하고 표현하고」 및 교사용 지도서 · 86단위 성취 위계 | ![Textbook](https://img.shields.io/badge/7단계_GRR-교과서_설계-1D4ED8?style=flat-square) |
+| 📘 [**literacy-textbook**](https://github.com/ll7098ll/literacy-textbook) | 초등 6학년 문해력 교과서 「읽고 생각하고 표현하고」 및 교사용 지도서 · 86단위 성취 위계 · [**웹 쇼케이스 ↗**](https://ll7098ll.github.io/literacy-textbook/) | ![Textbook](https://img.shields.io/badge/7단계_GRR-교과서_설계-1D4ED8?style=flat-square) |
 | 🧠 [**literacy**](https://github.com/ll7098ll/literacy) | 초등 5·6학년 AI 문해력 진단 및 학습 스마트 코스웨어 (Smart Literacy LMS) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | 🌈 [**prism**](https://github.com/ll7098ll/prism) | 국가 교육과정 기반 생성형 AI 인터랙티브 스토리텔링 교과서 플랫폼 | ![Next.js](https://img.shields.io/badge/AI_Textbook-TypeScript-4F46E5?style=flat-square) |
 
@@ -108,6 +108,7 @@
 | :--- | :--- | :--- |
 | ⚙️ [**specforge**](https://github.com/ll7098ll/specforge) | 명세 분해 · 적대적 Pytest · 자가 치유 · AST 변이 테스트 · Big-O 프로파일링 멀티 에이전트 파이프라인 | ![Python](https://img.shields.io/badge/Python-Autonomous_AI-7C3AED?style=flat-square) |
 | 🎨 [**prompt-studio**](https://github.com/ll7098ll/prompt-studio) | 화면 조립과 디자인 토큰 · 프롬프트 패키지(ZIP) 내보내기를 지원하는 한국어 UI 설계 편집기 | ![TypeScript](https://img.shields.io/badge/UI_Editor-TypeScript-6D28D9?style=flat-square) |
+| 🧩 [**modu-studio**](https://github.com/ll7098ll/modu-studio) | 모듈형 UI/UX 디자인과 멀티모달 AI 명세(Spec) 제작 스튜디오 · [**라이브 앱 ↗**](https://ll7098ll.github.io/modu-studio/) | ![TypeScript](https://img.shields.io/badge/UI_Studio-TypeScript-7C3AED?style=flat-square) |
 | 🛡️ [**face-blur-desktop**](https://github.com/ll7098ll/face-blur-desktop) | InsightFace SCRFD 기반 오프라인 얼굴 감지 · 일괄 블러 · EXIF 제거 Windows 데스크톱 앱 | ![Privacy](https://img.shields.io/badge/InsightFace-Offline_App-4338CA?style=flat-square) |
 | 🎬 [**motion-graphics-skill**](https://github.com/ll7098ll/motion-graphics-skill) | React / Remotion 60fps 모션 그래픽 기획 · 마스터 프롬프트 · 코드 자동 생성 에이전트 스킬 | ![Remotion](https://img.shields.io/badge/Remotion_4.x-60fps_Skill-9333EA?style=flat-square) |
 
