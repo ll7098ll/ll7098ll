@@ -60,9 +60,9 @@
       <h3>📖 <a href="https://github.com/ll7098ll/read-x">read-x (리드엑스)</a></h3>
       <p>읽는 방법을 배우는 <b>초등 1~6학년 문해력 코스웨어</b> — 진단·배치·읽기·쓰기·교사 검토·보호자 공개·학원 운영 통합 플랫폼</p>
       <p>
-        <img src="https://img.shields.io/badge/Courseware-초1~6_통합-2563EB?style=flat-square" alt="Courseware"/>
+        <a href="https://ll7098ll.github.io/read-x/"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open-2563EB?style=flat-square" alt="Live Demo"/></a>
+        <img src="https://img.shields.io/badge/Courseware-초1~6_통합-0F766E?style=flat-square" alt="Courseware"/>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       </p>
     </td>
   </tr>
@@ -71,9 +71,9 @@
       <h3>🏔️ <a href="https://github.com/ll7098ll/geo-ex">geo-ex (지형 탐험가)</a></h3>
       <p>세계와 한국의 <b>165개 지질 명소</b>를 3D 디오라마·등고선·지질 단면으로 직접 회전하며 탐구하는 지구과학 웹 플랫폼</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+        <a href="https://ll7098ll.github.io/geo-ex/"><img src="https://img.shields.io/badge/🚀_Live_App-Open-059669?style=flat-square" alt="Live App"/></a>
         <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
-        <img src="https://img.shields.io/badge/3D_Diorama-165_Sites-059669?style=flat-square" alt="165 Sites"/>
+        <img src="https://img.shields.io/badge/3D_Diorama-165_Sites-D97706?style=flat-square" alt="165 Sites"/>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -96,7 +96,7 @@
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| 📖 [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 배치 · 읽기 · 쓰기 · 교사 검토 · 운영 통합 | ![Courseware](https://img.shields.io/badge/Courseware-초1~6-2563EB?style=flat-square) |
+| 📖 [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 배치 · 읽기 · 쓰기 · 교사 검토 · 운영 통합 · [**체험판 ↗**](https://ll7098ll.github.io/read-x/) | ![Courseware](https://img.shields.io/badge/Courseware-초1~6-2563EB?style=flat-square) |
 | 🧭 [**math-learning-atlas-kr**](https://github.com/ll7098ll/math-learning-atlas-kr) | 2022 개정 초·중·고 수학 성취기준 435개 분석 및 개념 연결 연구 · [**웹 포털 ↗**](https://ll7098ll.github.io/math-learning-atlas-kr/) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | 📘 [**literacy-textbook**](https://github.com/ll7098ll/literacy-textbook) | 초등 6학년 문해력 교과서 「읽고 생각하고 표현하고」 및 교사용 지도서 · 86단위 성취 위계 · [**웹 쇼케이스 ↗**](https://ll7098ll.github.io/literacy-textbook/) | ![Textbook](https://img.shields.io/badge/7단계_GRR-교과서_설계-1D4ED8?style=flat-square) |
 | 🧠 [**literacy**](https://github.com/ll7098ll/literacy) | 초등 5·6학년 AI 문해력 진단 및 학습 스마트 코스웨어 (Smart Literacy LMS) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
@@ -106,28 +106,28 @@
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| 🏔️ [**geo-ex**](https://github.com/ll7098ll/geo-ex) | 세계와 한국의 165개 지질 명소를 3D 디오라마 · 등고선 · 지질 단면으로 탐구 | ![Three.js](https://img.shields.io/badge/Three.js-WebGL_3D-059669?style=flat-square) |
-| 🔥 [**wildfire**](https://github.com/ll7098ll/wildfire) | Three.js · 세포 자동자 · Rothermel 확산 모델 기반 3D 광역 산불 발화·확산 관제 시뮬레이터 | ![Simulation](https://img.shields.io/badge/Rothermel-3D_Sim-DC2626?style=flat-square) |
-| 🌡️ [**heat-lab**](https://github.com/ll7098ll/heat-lab) | 초등 5학년 과학 「열의 이동(전도·대류·복사)」 3D 인터랙티브 가상 실험실 | ![JS](https://img.shields.io/badge/JavaScript-3D_Lab-0D9488?style=flat-square) |
-| 🌦️ [**weather-lab**](https://github.com/ll7098ll/weather-lab) | 초등 5학년 과학 「날씨와 우리 생활」 온도·습도·기압 3D 가상 실험실 | ![JS](https://img.shields.io/badge/JavaScript-3D_Lab-0284C7?style=flat-square) |
-| ☀️ [**seasons-virtual-lab**](https://github.com/ll7098ll/seasons-virtual-lab) | 초등 6학년 과학 「계절의 변화」 태양 고도 · 남중고도 · 낮의 길이 인터랙티브 천문 실험실 | ![Astronomy](https://img.shields.io/badge/Astronomy-Interactive-D97706?style=flat-square) |
-| 🌍 [**earth-spin-orbit**](https://github.com/ll7098ll/earth-spin-orbit) | 초등 6학년 과학 「지구의 운동」 지구 자전·공전 3D/2D 천체 가상 실험실 | ![3D/2D](https://img.shields.io/badge/3D%2F2D_Orbit-Virtual_Lab-2563EB?style=flat-square) |
+| 🏔️ [**geo-ex**](https://github.com/ll7098ll/geo-ex) | 세계와 한국의 165개 지질 명소를 3D 디오라마 · 등고선 · 지질 단면으로 탐구 · [**라이브 앱 ↗**](https://ll7098ll.github.io/geo-ex/) | ![Three.js](https://img.shields.io/badge/Three.js-WebGL_3D-059669?style=flat-square) |
+| 🔥 [**wildfire**](https://github.com/ll7098ll/wildfire) | Three.js · 세포 자동자 · Rothermel 확산 모델 기반 3D 광역 산불 발화·확산 관제 시뮬레이터 · [**라이브 앱 ↗**](https://ll7098ll.github.io/wildfire/) | ![Simulation](https://img.shields.io/badge/Rothermel-3D_Sim-DC2626?style=flat-square) |
+| 🌡️ [**heat-lab**](https://github.com/ll7098ll/heat-lab) | 초등 5학년 과학 「열의 이동(전도·대류·복사)」 3D 인터랙티브 가상 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/heat-lab/) | ![JS](https://img.shields.io/badge/JavaScript-3D_Lab-0D9488?style=flat-square) |
+| 🌦️ [**weather-lab**](https://github.com/ll7098ll/weather-lab) | 초등 5학년 과학 「날씨와 우리 생활」 온도·습도·기압 3D 가상 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/weather-lab/) | ![JS](https://img.shields.io/badge/JavaScript-3D_Lab-0284C7?style=flat-square) |
+| ☀️ [**seasons-virtual-lab**](https://github.com/ll7098ll/seasons-virtual-lab) | 초등 6학년 과학 「계절의 변화」 태양 고도 · 남중고도 · 낮의 길이 인터랙티브 천문 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/seasons-virtual-lab/) | ![Astronomy](https://img.shields.io/badge/Astronomy-Interactive-D97706?style=flat-square) |
+| 🌍 [**earth-spin-orbit**](https://github.com/ll7098ll/earth-spin-orbit) | 초등 6학년 과학 「지구의 운동」 지구 자전·공전 3D/2D 천체 가상 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/earth-spin-orbit/) | ![3D/2D](https://img.shields.io/badge/3D%2F2D_Orbit-Virtual_Lab-2563EB?style=flat-square) |
 
 ### 🎮 체험형 시뮬레이션 · 사회 · 에듀게임
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| 📈 [**stock-school**](https://github.com/ll7098ll/stock-school) | 뉴스 분석과 모의 매매로 배우는 초·중등 실전 금융투자 교육 시뮬레이터 | ![TypeScript](https://img.shields.io/badge/FinEd-TypeScript-B45309?style=flat-square) |
-| ⛺ [**Safety-Craft**](https://github.com/ll7098ll/Safety-Craft) | 3D 복셀 기반 초등 캠핑 안전 서바이벌 교육 게임 | ![Voxel 3D](https://img.shields.io/badge/Voxel_3D-Safety_Game-EA580C?style=flat-square) |
-| 🚓 [**seabom-patrol**](https://github.com/ll7098ll/seabom-patrol) | 지도와 지역 데이터를 읽고 순찰차 배치를 비교·토의하는 사회과 수업용 웹 앱 | ![Social](https://img.shields.io/badge/Data_Map-사회과_탐구-0F766E?style=flat-square) |
-| 🏆 [**lol-manager**](https://github.com/ll7098ll/lol-manager) | LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임 | ![TypeScript](https://img.shields.io/badge/Match_Engine-TypeScript-7C2D12?style=flat-square) |
+| 📈 [**stock-school**](https://github.com/ll7098ll/stock-school) | 뉴스 분석과 모의 매매로 배우는 초·중등 실전 금융투자 교육 시뮬레이터 · [**라이브 앱 ↗**](https://ll7098ll.github.io/stock-school/) | ![TypeScript](https://img.shields.io/badge/FinEd-TypeScript-B45309?style=flat-square) |
+| ⛺ [**Safety-Craft**](https://github.com/ll7098ll/Safety-Craft) | 3D 복셀 기반 초등 캠핑 안전 서바이벌 교육 게임 · [**라이브 플레이 ↗**](https://ll7098ll.github.io/Safety-Craft/) | ![Voxel 3D](https://img.shields.io/badge/Voxel_3D-Safety_Game-EA580C?style=flat-square) |
+| 🚓 [**seabom-patrol**](https://github.com/ll7098ll/seabom-patrol) | 지도와 지역 데이터를 읽고 순찰차 배치를 비교·토의하는 사회과 수업용 웹 앱 · [**라이브 앱 ↗**](https://ll7098ll.github.io/seabom-patrol/) | ![Social](https://img.shields.io/badge/Data_Map-사회과_탐구-0F766E?style=flat-square) |
+| 🏆 [**lol-manager**](https://github.com/ll7098ll/lol-manager) | LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임 · [**라이브 플레이 ↗**](https://ll7098ll.github.io/lol-manager/) | ![TypeScript](https://img.shields.io/badge/Match_Engine-TypeScript-7C2D12?style=flat-square) |
 
 ### 🤖 AI 에이전트 · 디자인 · 개발 도구
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
 | 🧩 [**modu-studio**](https://github.com/ll7098ll/modu-studio) | 블록형 UI/UX 디자인과 멀티모달 AI 명세(Spec) 제작 스튜디오 · [**라이브 앱 ↗**](https://ll7098ll.github.io/modu-studio/) | ![TypeScript](https://img.shields.io/badge/UI_Studio-React_19-7C3AED?style=flat-square) |
-| 🎨 [**prompt-studio**](https://github.com/ll7098ll/prompt-studio) | 화면 조립과 디자인 토큰 · 프롬프트 패키지(ZIP) 내보내기를 지원하는 한국어 UI 설계 편집기 | ![TypeScript](https://img.shields.io/badge/UI_Editor-Next.js-6D28D9?style=flat-square) |
+| 🎨 [**prompt-studio**](https://github.com/ll7098ll/prompt-studio) | 화면 조립과 디자인 토큰 · 프롬프트 패키지(ZIP) 내보내기를 지원하는 한국어 UI 설계 편집기 · [**라이브 앱 ↗**](https://ll7098ll.github.io/prompt-studio/) | ![TypeScript](https://img.shields.io/badge/UI_Editor-Next.js-6D28D9?style=flat-square) |
 | ⚙️ [**specforge**](https://github.com/ll7098ll/specforge) | 명세 분해 · 적대적 Pytest · 자가 치유 · AST 변이 테스트 · Big-O 프로파일링 멀티 에이전트 파이프라인 | ![Python](https://img.shields.io/badge/Python-Autonomous_AI-7C3AED?style=flat-square) |
 | 🛡️ [**face-blur-desktop**](https://github.com/ll7098ll/face-blur-desktop) | InsightFace SCRFD 기반 오프라인 얼굴 감지 · 일괄 블러 · EXIF 제거 Windows 데스크톱 앱 | ![Privacy](https://img.shields.io/badge/InsightFace-Offline_App-4338CA?style=flat-square) |
 | 🎬 [**motion-graphics-skill**](https://github.com/ll7098ll/motion-graphics-skill) | React / Remotion 60fps 모션 그래픽 기획 · 마스터 프롬프트 · 코드 자동 생성 에이전트 스킬 | ![Remotion](https://img.shields.io/badge/Remotion_4.x-60fps_Skill-9333EA?style=flat-square) |
