@@ -9,6 +9,8 @@
 [![Simulations & Games](https://img.shields.io/badge/🎮_체험형_시뮬레이션-4_Projects-D97706?style=for-the-badge)](#-체험형-시뮬레이션--사회--에듀게임)
 [![AI & Creative Tools](https://img.shields.io/badge/🤖_AI·창작·개발_도구-6_Projects-7C3AED?style=for-the-badge)](#-ai-에이전트--창작--개발-도구)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-byeongmin--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/byeongmin-lee/)
+
 </div>
 
 ---
