@@ -1,30 +1,30 @@
-<svg width="1200" height="104" viewBox="0 0 1200 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="106" viewBox="0 0 1200 106" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ll7098ll Footer">
   <defs>
-    <linearGradient id="footBgLight" x1="0" y1="0" x2="1200" y2="104" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F8FAFF"/>
-      <stop offset="50%" stop-color="#EEF2FF"/>
-      <stop offset="100%" stop-color="#F0FDF4"/>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1200" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1118"/>
+      <stop offset="50%" stop-color="#141928"/>
+      <stop offset="100%" stop-color="#121C24"/>
     </linearGradient>
-    <linearGradient id="waveLight1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.32"/>
-      <stop offset="50%" stop-color="#A5B4FC" stop-opacity="0.36"/>
-      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.32"/>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.22"/>
     </linearGradient>
-    <clipPath id="footClipLight">
-      <rect width="1200" height="104" rx="18"/>
+    <clipPath id="footClip">
+      <rect width="1200" height="106" rx="18"/>
     </clipPath>
     <style>
-      .f-sans { font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', system-ui, sans-serif; }
+      .f-sans { font-family: Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', system-ui, sans-serif; }
       .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
     </style>
   </defs>
 
-  <g clip-path="url(#footClipLight)">
-    <rect width="1200" height="104" fill="url(#footBgLight)"/>
-    <path d="M0 64 Q 300 24, 600 58 T 1200 44 L 1200 104 L 0 104 Z" fill="url(#waveLight1)"/>
-    <path d="M0 78 Q 360 48, 720 76 T 1200 66 L 1200 104 L 0 104 Z" fill="#FFFFFF" fill-opacity="0.62"/>
-    <text x="600" y="47" text-anchor="middle" fill="#0F172A" font-size="15.5" font-weight="800" class="f-sans">교실의 호기심을 코드와 3D, 그리고 AI로 연결합니다</text>
-    <text x="600" y="71" text-anchor="middle" fill="#475569" font-size="12" font-weight="600" class="f-mono">ll7098ll · Interactive Learning Labs · Curriculum Engineering · Autonomous AI Tools</text>
-    <rect x="0.75" y="0.75" width="1198.5" height="102.5" rx="17.5" stroke="#CBD5E1" stroke-width="1.5"/>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="106" fill="url(#footBg)"/>
+    <path d="M0 66 Q 300 26, 600 60 T 1200 46 L 1200 106 L 0 106 Z" fill="url(#waveGrad)"/>
+    <path d="M0 80 Q 360 50, 720 78 T 1200 68 L 1200 106 L 0 106 Z" fill="#FFFFFF" fill-opacity="0.04"/>
+    <text x="600" y="48" text-anchor="middle" fill="#F8FAFC" font-size="15.5" font-weight="800" class="f-sans">교실의 호기심을 코드와 3D, Rust, 그리고 AI로 연결합니다</text>
+    <text x="600" y="72" text-anchor="middle" fill="#94A3B8" font-size="12" font-weight="600" class="f-mono">ll7098ll · Interactive Learning Labs · Curriculum Engineering · Autonomous AI Tools</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="104.5" rx="17.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
   </g>
 </svg>

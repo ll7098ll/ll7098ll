@@ -1,156 +1,161 @@
-<svg width="1200" height="450" viewBox="0 0 1200 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="494" viewBox="0 0 1200 494" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ll7098ll Project Ecosystem Architecture">
   <defs>
-    <linearGradient id="ecoBgLight" x1="0" y1="0" x2="1200" y2="450" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F8FAFC"/>
+    <linearGradient id="ecoBg" x1="0" y1="0" x2="1200" y2="494" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1118"/>
+      <stop offset="100%" stop-color="#151926"/>
     </linearGradient>
-    <linearGradient id="hubGradLight" x1="440" y1="24" x2="760" y2="96" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hubGrad" x1="410" y1="24" x2="790" y2="96" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="52%" stop-color="#4F46E5"/>
       <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
     <style>
-      .f-sans { font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', system-ui, sans-serif; }
+      .f-sans { font-family: Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', system-ui, sans-serif; }
       .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
     </style>
   </defs>
 
-  <rect width="1200" height="450" rx="20" fill="url(#ecoBgLight)" stroke="#E2E8F0" stroke-width="1.5"/>
-
-  <!-- Section Caption -->
-  <text x="36" y="38" fill="#64748B" font-size="12" font-weight="700" letter-spacing="1.5" class="f-mono">PROJECT ECOSYSTEM ARCHITECTURE</text>
+  <rect width="1200" height="494" rx="20" fill="url(#ecoBg)" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+  <text x="36" y="38" fill="#64748B" font-size="11.5" font-weight="700" letter-spacing="1.6" class="f-mono">PROJECT ECOSYSTEM ARCHITECTURE</text>
 
   <!-- Central Hub -->
-  <rect x="440" y="24" width="320" height="72" rx="16" fill="url(#hubGradLight)"/>
+  <rect x="415" y="24" width="370" height="72" rx="16" fill="url(#hubGrad)"/>
   <text x="600" y="55" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="800" class="f-sans">ll7098ll · EdTech &amp; AI Lab</text>
-  <text x="600" y="79" text-anchor="middle" fill="#E0E7FF" font-size="12" font-weight="600" class="f-mono">4 Core Domains · 20+ Open Projects</text>
+  <text x="600" y="79" text-anchor="middle" fill="#E0E7FF" font-size="12" font-weight="600" class="f-mono">4 Pillars · 23 Public Apps · 15 Private R&amp;D</text>
 
-  <!-- Connecting Curved Bezier Branches -->
-  <path d="M510 96 C510 132, 165 112, 165 156" stroke="#3B82F6" stroke-width="2" stroke-opacity="0.7" fill="none"/>
-  <path d="M570 96 C570 132, 455 118, 455 156" stroke="#10B981" stroke-width="2" stroke-opacity="0.7" fill="none"/>
-  <path d="M630 96 C630 132, 745 118, 745 156" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.7" fill="none"/>
-  <path d="M690 96 C690 132, 1035 112, 1035 156" stroke="#8B5CF6" stroke-width="2" stroke-opacity="0.7" fill="none"/>
+  <!-- Bezier Branches -->
+  <path d="M500 96 C500 132, 165 112, 165 154" stroke="#3B82F6" stroke-width="2" stroke-opacity="0.78" fill="none"/>
+  <path d="M565 96 C565 132, 455 118, 455 154" stroke="#10B981" stroke-width="2" stroke-opacity="0.78" fill="none"/>
+  <path d="M635 96 C635 132, 745 118, 745 154" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.78" fill="none"/>
+  <path d="M700 96 C700 132, 1035 112, 1035 154" stroke="#A855F7" stroke-width="2" stroke-opacity="0.78" fill="none"/>
 
-  <circle cx="165" cy="156" r="4.5" fill="#2563EB"/>
-  <circle cx="455" cy="156" r="4.5" fill="#059669"/>
-  <circle cx="745" cy="156" r="4.5" fill="#D97706"/>
-  <circle cx="1035" cy="156" r="4.5" fill="#7C3AED"/>
+  <circle cx="165" cy="154" r="4.5" fill="#3B82F6"/>
+  <circle cx="455" cy="154" r="4.5" fill="#10B981"/>
+  <circle cx="745" cy="154" r="4.5" fill="#F59E0B"/>
+  <circle cx="1035" cy="154" r="4.5" fill="#A855F7"/>
 
-  <!-- Card 1: Curriculum & Literacy -->
-  <g transform="translate(30, 162)">
-    <rect width="270" height="256" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
-    <rect x="0" y="0" width="270" height="5" rx="2.5" fill="#2563EB"/>
-    <rect x="20" y="22" width="40" height="40" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
-    <path d="M31 34 H45 C47 34 49 36 49 38 V50 C49 48 47 47 45 47 H31 V34 Z M49 38 C49 36 51 34 53 34" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <text x="72" y="39" fill="#2563EB" font-size="11" font-weight="700" class="f-mono">PILLAR 01 · 5 REPOS</text>
-    <text x="72" y="59" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">교육과정 · 문해력</text>
-    <text x="20" y="88" fill="#64748B" font-size="12.5" class="f-sans">2022 개정 성취기준·스마트 코스웨어</text>
+  <!-- Pillar 1: Curriculum, Literacy & Classroom (7) -->
+  <g transform="translate(30, 160)">
+    <rect width="270" height="302" rx="16" fill="#161B27" stroke="#3B82F6" stroke-opacity="0.42" stroke-width="1.4"/>
+    <rect x="0" y="0" width="270" height="4" rx="2" fill="#3B82F6"/>
+    <text x="20" y="34" fill="#60A5FA" font-size="11" font-weight="700" class="f-mono">PILLAR 01 · 7 PUBLIC</text>
+    <text x="20" y="56" fill="#F8FAFC" font-size="16" font-weight="800" class="f-sans">교육과정 · 문해력 · 교실</text>
+    <text x="20" y="78" fill="#94A3B8" font-size="12" class="f-sans">AI 튜터·코스웨어·교과서·시간표</text>
 
-    <rect x="20" y="106" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="123" fill="#1E3A8A" font-size="11.5" font-weight="700" class="f-mono">read-x</text>
-    <text x="240" y="123" text-anchor="end" fill="#475569" font-size="10.8" class="f-sans">초1~6 문해력 LMS</text>
+    <rect x="18" y="96" width="234" height="26" rx="7" fill="#1E2536" stroke="#3B82F6" stroke-opacity="0.32"/>
+    <text x="28" y="113" fill="#93C5FD" font-size="11.5" font-weight="700" class="f-mono">edu-chat</text>
+    <text x="242" y="113" text-anchor="end" fill="#CBD5E1" font-size="10.5" class="f-sans">소크라테스 AI 수업채팅</text>
 
-    <rect x="20" y="138" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="155" fill="#1E3A8A" font-size="11.5" font-weight="700" class="f-mono">math-learning-atlas</text>
-    <text x="240" y="155" text-anchor="end" fill="#2563EB" font-size="10.8" font-weight="700" class="f-sans">435 기준</text>
+    <rect x="18" y="128" width="234" height="26" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="145" fill="#93C5FD" font-size="11.5" font-weight="700" class="f-mono">read-x</text>
+    <text x="242" y="145" text-anchor="end" fill="#CBD5E1" font-size="10.5" class="f-sans">초1~6 문해력 코스웨어</text>
 
-    <rect x="20" y="170" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="187" fill="#1E3A8A" font-size="11.5" font-weight="700" class="f-mono">literacy-textbook</text>
-    <text x="240" y="187" text-anchor="end" fill="#475569" font-size="10.8" class="f-sans">교과서·지도서</text>
+    <rect x="18" y="160" width="234" height="26" rx="7" fill="#1E2536" stroke="#3B82F6" stroke-opacity="0.32"/>
+    <text x="28" y="177" fill="#93C5FD" font-size="11.2" font-weight="700" class="f-mono">timetable-studio</text>
+    <text x="242" y="177" text-anchor="end" fill="#CBD5E1" font-size="10.5" class="f-sans">전담시간표 HWPX</text>
 
-    <rect x="20" y="202" width="110" height="26" rx="7" fill="#EFF6FF" stroke="#BFDBFE"/>
-    <text x="75" y="219" text-anchor="middle" fill="#1D4ED8" font-size="11.5" font-weight="700" class="f-mono">literacy</text>
+    <rect x="18" y="192" width="234" height="26" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="209" fill="#93C5FD" font-size="11" font-weight="700" class="f-mono">math-learning-atlas</text>
+    <text x="242" y="209" text-anchor="end" fill="#60A5FA" font-size="10.5" font-weight="700" class="f-sans">435 기준</text>
 
-    <rect x="140" y="202" width="110" height="26" rx="7" fill="#EFF6FF" stroke="#BFDBFE"/>
-    <text x="195" y="219" text-anchor="middle" fill="#1D4ED8" font-size="11.5" font-weight="700" class="f-mono">prism</text>
+    <rect x="18" y="224" width="234" height="26" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="241" fill="#93C5FD" font-size="11.2" font-weight="700" class="f-mono">literacy-textbook</text>
+    <text x="242" y="241" text-anchor="end" fill="#CBD5E1" font-size="10.5" class="f-sans">86단위 교과서</text>
+
+    <rect x="18" y="258" width="112" height="26" rx="7" fill="#1B2A4A" stroke="#3B82F6" stroke-opacity="0.38"/>
+    <text x="74" y="275" text-anchor="middle" fill="#DBEAFE" font-size="11.2" font-weight="700" class="f-mono">literacy</text>
+    <rect x="140" y="258" width="112" height="26" rx="7" fill="#1B2A4A" stroke="#3B82F6" stroke-opacity="0.38"/>
+    <text x="196" y="275" text-anchor="middle" fill="#DBEAFE" font-size="11.2" font-weight="700" class="f-mono">prism</text>
   </g>
 
-  <!-- Card 2: 3D Science / Geo / Social Labs -->
-  <g transform="translate(320, 162)">
-    <rect width="270" height="256" rx="16" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5"/>
-    <rect x="0" y="0" width="270" height="5" rx="2.5" fill="#059669"/>
-    <rect x="20" y="22" width="40" height="40" rx="10" fill="#ECFDF5" stroke="#6EE7B7"/>
-    <circle cx="40" cy="42" r="10" stroke="#059669" stroke-width="2" fill="none"/>
-    <ellipse cx="40" cy="42" rx="10" ry="4" stroke="#059669" stroke-width="1.5" fill="none"/>
-    <line x1="40" y1="32" x2="40" y2="52" stroke="#059669" stroke-width="1.5"/>
-    <text x="72" y="39" fill="#059669" font-size="11" font-weight="700" class="f-mono">PILLAR 02 · 6 REPOS</text>
-    <text x="72" y="59" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">3D 과학·지리 실험실</text>
-    <text x="20" y="88" fill="#64748B" font-size="12.5" class="f-sans">Three.js · WebGL 기반 탐구 시뮬레이션</text>
+  <!-- Pillar 2: 3D Science & Geo Labs (6) -->
+  <g transform="translate(320, 160)">
+    <rect width="270" height="302" rx="16" fill="#161B27" stroke="#10B981" stroke-opacity="0.42" stroke-width="1.4"/>
+    <rect x="0" y="0" width="270" height="4" rx="2" fill="#10B981"/>
+    <text x="20" y="34" fill="#34D399" font-size="11" font-weight="700" class="f-mono">PILLAR 02 · 6 PUBLIC</text>
+    <text x="20" y="56" fill="#F8FAFC" font-size="16" font-weight="800" class="f-sans">3D 과학 · 지리 실험실</text>
+    <text x="20" y="78" fill="#94A3B8" font-size="12" class="f-sans">Three.js · WebGL 탐구 시뮬레이션</text>
 
-    <rect x="20" y="106" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="123" fill="#065F46" font-size="11.5" font-weight="700" class="f-mono">geo-ex</text>
-    <text x="240" y="123" text-anchor="end" fill="#059669" font-size="10.8" font-weight="700" class="f-sans">165 지질 명소 3D</text>
+    <rect x="18" y="96" width="234" height="28" rx="7" fill="#1E2536" stroke="#10B981" stroke-opacity="0.32"/>
+    <text x="28" y="114" fill="#6EE7B7" font-size="11.5" font-weight="700" class="f-mono">geo-ex</text>
+    <text x="242" y="114" text-anchor="end" fill="#34D399" font-size="10.8" font-weight="700" class="f-sans">165 지질 명소 3D</text>
 
-    <rect x="20" y="138" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="155" fill="#065F46" font-size="11.5" font-weight="700" class="f-mono">wildfire</text>
-    <text x="240" y="155" text-anchor="end" fill="#475569" font-size="10.8" class="f-sans">Rothermel 산불 3D</text>
+    <rect x="18" y="132" width="234" height="28" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="150" fill="#6EE7B7" font-size="11.5" font-weight="700" class="f-mono">wildfire</text>
+    <text x="242" y="150" text-anchor="end" fill="#CBD5E1" font-size="10.8" class="f-sans">Rothermel 산불 3D</text>
 
-    <rect x="20" y="170" width="110" height="26" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/>
-    <text x="75" y="187" text-anchor="middle" fill="#047857" font-size="11.5" font-weight="700" class="f-mono">heat-lab</text>
-    <rect x="140" y="170" width="110" height="26" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/>
-    <text x="195" y="187" text-anchor="middle" fill="#047857" font-size="11.5" font-weight="700" class="f-mono">weather-lab</text>
+    <rect x="18" y="168" width="234" height="28" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="186" fill="#6EE7B7" font-size="11.5" font-weight="700" class="f-mono">heat-lab</text>
+    <text x="242" y="186" text-anchor="end" fill="#CBD5E1" font-size="10.8" class="f-sans">열의 이동 3D 실험</text>
 
-    <rect x="20" y="202" width="110" height="26" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/>
-    <text x="75" y="219" text-anchor="middle" fill="#047857" font-size="11" font-weight="700" class="f-mono">seasons-lab</text>
-    <rect x="140" y="202" width="110" height="26" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/>
-    <text x="195" y="219" text-anchor="middle" fill="#047857" font-size="11" font-weight="700" class="f-mono">earth-orbit</text>
+    <rect x="18" y="204" width="234" height="28" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="222" fill="#6EE7B7" font-size="11.5" font-weight="700" class="f-mono">weather-lab</text>
+    <text x="242" y="222" text-anchor="end" fill="#CBD5E1" font-size="10.8" class="f-sans">날씨·기압 3D 실험</text>
+
+    <rect x="18" y="242" width="112" height="42" rx="7" fill="#132A24" stroke="#10B981" stroke-opacity="0.38"/>
+    <text x="74" y="261" text-anchor="middle" fill="#A7F3D0" font-size="10.8" font-weight="700" class="f-mono">seasons-lab</text>
+    <text x="74" y="276" text-anchor="middle" fill="#6EE7B7" font-size="9.8" class="f-sans">계절·태양고도</text>
+
+    <rect x="140" y="242" width="112" height="42" rx="7" fill="#132A24" stroke="#10B981" stroke-opacity="0.38"/>
+    <text x="196" y="261" text-anchor="middle" fill="#A7F3D0" font-size="10.8" font-weight="700" class="f-mono">earth-orbit</text>
+    <text x="196" y="276" text-anchor="middle" fill="#6EE7B7" font-size="9.8" class="f-sans">자전·공전 3D</text>
   </g>
 
-  <!-- Card 3: Simulation & Educational Games -->
-  <g transform="translate(610, 162)">
-    <rect width="270" height="256" rx="16" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5"/>
-    <rect x="0" y="0" width="270" height="5" rx="2.5" fill="#D97706"/>
-    <rect x="20" y="22" width="40" height="40" rx="10" fill="#FFFBEB" stroke="#FCD34D"/>
-    <rect x="30" y="36" width="20" height="12" rx="4" stroke="#B45309" stroke-width="2" fill="none"/>
-    <circle cx="36" cy="42" r="1.5" fill="#B45309"/>
-    <circle cx="44" cy="40" r="1.5" fill="#B45309"/>
-    <circle cx="44" cy="44" r="1.5" fill="#B45309"/>
-    <text x="72" y="39" fill="#D97706" font-size="11" font-weight="700" class="f-mono">PILLAR 03 · 4 REPOS</text>
-    <text x="72" y="59" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">체험형 시뮬레이션</text>
-    <text x="20" y="88" fill="#64748B" font-size="12.5" class="f-sans">사회·금융·안전·전략 의사결정 게임</text>
+  <!-- Pillar 3: Interactive Simulations & Games (4) -->
+  <g transform="translate(610, 160)">
+    <rect width="270" height="302" rx="16" fill="#161B27" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="1.4"/>
+    <rect x="0" y="0" width="270" height="4" rx="2" fill="#F59E0B"/>
+    <text x="20" y="34" fill="#FBBF24" font-size="11" font-weight="700" class="f-mono">PILLAR 03 · 4 PUBLIC</text>
+    <text x="20" y="56" fill="#F8FAFC" font-size="16" font-weight="800" class="f-sans">체험형 시뮬레이션</text>
+    <text x="20" y="78" fill="#94A3B8" font-size="12" class="f-sans">금융·안전·사회·전략 의사결정 게임</text>
 
-    <rect x="20" y="106" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="123" fill="#92400E" font-size="11.5" font-weight="700" class="f-mono">stock-school</text>
-    <text x="240" y="123" text-anchor="end" fill="#B45309" font-size="10.8" font-weight="700" class="f-sans">금융투자 시뮬레이터</text>
+    <rect x="18" y="102" width="234" height="38" rx="8" fill="#1E2536" stroke="#F59E0B" stroke-opacity="0.34"/>
+    <text x="28" y="120" fill="#FCD34D" font-size="11.8" font-weight="700" class="f-mono">stock-school</text>
+    <text x="28" y="134" fill="#94A3B8" font-size="10.2" class="f-sans">뉴스 분석 · 모의 투자 금융교육</text>
 
-    <rect x="20" y="138" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="155" fill="#92400E" font-size="11.5" font-weight="700" class="f-mono">Safety-Craft</text>
-    <text x="240" y="155" text-anchor="end" fill="#475569" font-size="10.8" class="f-sans">3D 복셀 캠핑 안전</text>
+    <rect x="18" y="148" width="234" height="38" rx="8" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="166" fill="#FCD34D" font-size="11.8" font-weight="700" class="f-mono">Safety-Craft</text>
+    <text x="28" y="180" fill="#94A3B8" font-size="10.2" class="f-sans">3D 복셀 초등 캠핑 안전 서바이벌</text>
 
-    <rect x="20" y="170" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="187" fill="#92400E" font-size="11.5" font-weight="700" class="f-mono">seabom-patrol</text>
-    <text x="240" y="187" text-anchor="end" fill="#475569" font-size="10.8" class="f-sans">지도 데이터 토의</text>
+    <rect x="18" y="194" width="234" height="38" rx="8" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="212" fill="#FCD34D" font-size="11.8" font-weight="700" class="f-mono">seabom-patrol</text>
+    <text x="28" y="226" fill="#94A3B8" font-size="10.2" class="f-sans">지역 데이터 지도 순찰차 배치 토의</text>
 
-    <rect x="20" y="202" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="219" fill="#92400E" font-size="11.5" font-weight="700" class="f-mono">lol-manager</text>
-    <text x="240" y="219" text-anchor="end" fill="#475569" font-size="10.8" class="f-sans">구단 운영·밴픽 엔진</text>
+    <rect x="18" y="240" width="234" height="38" rx="8" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="258" fill="#FCD34D" font-size="11.8" font-weight="700" class="f-mono">lol-manager</text>
+    <text x="28" y="272" fill="#94A3B8" font-size="10.2" class="f-sans">LCK 구단 운영 · 밴픽 · 매치 엔진</text>
   </g>
 
-  <!-- Card 4: AI Agents & Dev/Desktop Tools -->
-  <g transform="translate(900, 162)">
-    <rect width="270" height="256" rx="16" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.5"/>
-    <rect x="0" y="0" width="270" height="5" rx="2.5" fill="#7C3AED"/>
-    <rect x="20" y="22" width="40" height="40" rx="10" fill="#F5F3FF" stroke="#C4B5FD"/>
-    <path d="M40 31 L43 39 L51 42 L43 45 L40 53 L37 45 L29 42 L37 39 Z" fill="#7C3AED"/>
-    <text x="72" y="39" fill="#7C3AED" font-size="11" font-weight="700" class="f-mono">PILLAR 04 · 5 REPOS</text>
-    <text x="72" y="59" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">AI 에이전트 · 도구</text>
-    <text x="20" y="88" fill="#64748B" font-size="12.5" class="f-sans">자율 코딩·UI 디자인·모션·개인정보 보호</text>
+  <!-- Pillar 4: AI Agents, Creative & Dev Tools (6) -->
+  <g transform="translate(900, 160)">
+    <rect width="270" height="302" rx="16" fill="#161B27" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1.4"/>
+    <rect x="0" y="0" width="270" height="4" rx="2" fill="#A855F7"/>
+    <text x="20" y="34" fill="#C084FC" font-size="11" font-weight="700" class="f-mono">PILLAR 04 · 6 PUBLIC</text>
+    <text x="20" y="56" fill="#F8FAFC" font-size="16" font-weight="800" class="f-sans">AI · 창작 · 개발 도구</text>
+    <text x="20" y="78" fill="#94A3B8" font-size="12" class="f-sans">Rust WASM·UI 스튜디오·자율 코딩</text>
 
-    <rect x="20" y="106" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="123" fill="#5B21B6" font-size="11.5" font-weight="700" class="f-mono">specforge</text>
-    <text x="240" y="123" text-anchor="end" fill="#7C3AED" font-size="10.8" font-weight="700" class="f-sans">자율 소프트웨어 팩토리</text>
+    <rect x="18" y="96" width="234" height="28" rx="7" fill="#231A38" stroke="#A855F7" stroke-opacity="0.45"/>
+    <text x="28" y="114" fill="#FDBA74" font-size="11.5" font-weight="700" class="f-mono">moa-type</text>
+    <text x="242" y="114" text-anchor="end" fill="#DDD6FE" font-size="10.5" font-weight="700" class="f-sans">Rust WASM 한글폰트</text>
 
-    <rect x="20" y="138" width="110" height="26" rx="7" fill="#F5F3FF" stroke="#DDD6FE"/>
-    <text x="75" y="155" text-anchor="middle" fill="#5B21B6" font-size="11" font-weight="700" class="f-mono">modu-studio</text>
-    <rect x="140" y="138" width="110" height="26" rx="7" fill="#F5F3FF" stroke="#DDD6FE"/>
-    <text x="195" y="155" text-anchor="middle" fill="#5B21B6" font-size="10.5" font-weight="700" class="f-mono">prompt-studio</text>
+    <rect x="18" y="132" width="234" height="28" rx="7" fill="#1E2536" stroke="#A855F7" stroke-opacity="0.30"/>
+    <text x="28" y="150" fill="#DDD6FE" font-size="11.5" font-weight="700" class="f-mono">modu-studio</text>
+    <text x="242" y="150" text-anchor="end" fill="#CBD5E1" font-size="10.5" class="f-sans">모듈형 UI·AI 스펙</text>
 
-    <rect x="20" y="170" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="187" fill="#5B21B6" font-size="11.2" font-weight="700" class="f-mono">face-blur-desktop</text>
-    <text x="240" y="187" text-anchor="end" fill="#475569" font-size="10.5" class="f-sans">오프라인 블러</text>
+    <rect x="18" y="168" width="234" height="28" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="186" fill="#DDD6FE" font-size="11.5" font-weight="700" class="f-mono">prompt-studio</text>
+    <text x="242" y="186" text-anchor="end" fill="#CBD5E1" font-size="10.5" class="f-sans">UI 조립·토큰 ZIP</text>
 
-    <rect x="20" y="202" width="230" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-    <text x="30" y="219" fill="#5B21B6" font-size="11.2" font-weight="700" class="f-mono">motion-graphics</text>
-    <text x="240" y="219" text-anchor="end" fill="#475569" font-size="10.5" class="f-sans">Remotion 60fps</text>
+    <rect x="18" y="204" width="234" height="28" rx="7" fill="#1E2536" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="222" fill="#DDD6FE" font-size="11.5" font-weight="700" class="f-mono">specforge</text>
+    <text x="242" y="222" text-anchor="end" fill="#CBD5E1" font-size="10.5" class="f-sans">자율 소프트웨어 팩토리</text>
+
+    <rect x="18" y="242" width="112" height="42" rx="7" fill="#1E1A33" stroke="#A855F7" stroke-opacity="0.35"/>
+    <text x="74" y="261" text-anchor="middle" fill="#DDD6FE" font-size="10.5" font-weight="700" class="f-mono">face-blur</text>
+    <text x="74" y="276" text-anchor="middle" fill="#A1A1AA" font-size="9.8" class="f-sans">오프라인 블러</text>
+
+    <rect x="140" y="242" width="112" height="42" rx="7" fill="#1E1A33" stroke="#A855F7" stroke-opacity="0.35"/>
+    <text x="196" y="261" text-anchor="middle" fill="#DDD6FE" font-size="10.2" font-weight="700" class="f-mono">motion-skill</text>
+    <text x="196" y="276" text-anchor="middle" fill="#A1A1AA" font-size="9.8" class="f-sans">Remotion 60fps</text>
   </g>
 </svg>

@@ -1,61 +1,54 @@
-<svg width="1200" height="210" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="214" viewBox="0 0 1200 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How I Design and Build Pipeline">
   <defs>
-    <linearGradient id="pipeBgLight" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F8FAFC"/>
+    <linearGradient id="pipeBg" x1="0" y1="0" x2="1200" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1118"/>
+      <stop offset="100%" stop-color="#151926"/>
     </linearGradient>
     <style>
-      .f-sans { font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', system-ui, sans-serif; }
+      .f-sans { font-family: Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', system-ui, sans-serif; }
       .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
     </style>
   </defs>
 
-  <rect width="1200" height="210" rx="18" fill="url(#pipeBgLight)" stroke="#E2E8F0" stroke-width="1.5"/>
-  <text x="34" y="34" fill="#64748B" font-size="12" font-weight="700" letter-spacing="1.5" class="f-mono">HOW I DESIGN &amp; BUILD</text>
+  <rect width="1200" height="214" rx="18" fill="url(#pipeBg)" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+  <text x="34" y="34" fill="#64748B" font-size="11.5" font-weight="700" letter-spacing="1.6" class="f-mono">HOW I DESIGN &amp; BUILD</text>
 
-  <!-- Step 1 -->
   <g transform="translate(32, 52)">
-    <rect width="256" height="130" rx="14" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
-    <rect x="18" y="18" width="56" height="22" rx="6" fill="#EFF6FF"/>
-    <text x="46" y="33" text-anchor="middle" fill="#1D4ED8" font-size="11" font-weight="700" class="f-mono">STEP 01</text>
-    <text x="18" y="64" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">교육과정·문제 구조화</text>
-    <text x="18" y="88" fill="#475569" font-size="12.5" class="f-sans">2022 개정 성취기준 분석과</text>
-    <text x="18" y="108" fill="#475569" font-size="12.5" class="f-sans">현장 학습자 난점 사전 정의</text>
+    <rect width="256" height="134" rx="14" fill="#161B27" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="60" height="22" rx="6" fill="#3B82F6" fill-opacity="0.18"/>
+    <text x="48" y="33" text-anchor="middle" fill="#93C5FD" font-size="11" font-weight="700" class="f-mono">STEP 01</text>
+    <text x="18" y="66" fill="#F8FAFC" font-size="15.5" font-weight="800" class="f-sans">교육과정 · 문제 구조화</text>
+    <text x="18" y="90" fill="#94A3B8" font-size="12.2" class="f-sans">2022 개정 성취기준 분석과</text>
+    <text x="18" y="110" fill="#94A3B8" font-size="12.2" class="f-sans">PRE-FLIGHT · Pre-Mortem 선행 설계</text>
   </g>
+  <path d="M298 119 L322 119 M315 112 L323 119 L315 126" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <path d="M298 117 L322 117 M315 110 L323 117 L315 124" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Step 2 -->
   <g transform="translate(332, 52)">
-    <rect width="256" height="130" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.4"/>
-    <rect x="18" y="18" width="56" height="22" rx="6" fill="#ECFDF5"/>
-    <text x="46" y="33" text-anchor="middle" fill="#047857" font-size="11" font-weight="700" class="f-mono">STEP 02</text>
-    <text x="18" y="64" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">3D · 인터랙티브 구현</text>
-    <text x="18" y="88" fill="#475569" font-size="12.5" class="f-sans">Three.js · React · Python으로</text>
-    <text x="18" y="108" fill="#475569" font-size="12.5" class="f-sans">직접 조작하며 탐구하는 시뮬레이션</text>
+    <rect width="256" height="134" rx="14" fill="#161B27" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="60" height="22" rx="6" fill="#10B981" fill-opacity="0.18"/>
+    <text x="48" y="33" text-anchor="middle" fill="#6EE7B7" font-size="11" font-weight="700" class="f-mono">STEP 02</text>
+    <text x="18" y="66" fill="#F8FAFC" font-size="15.5" font-weight="800" class="f-sans">3D · WASM · 인터랙션 구현</text>
+    <text x="18" y="90" fill="#94A3B8" font-size="12.2" class="f-sans">React · Three.js · Rust WASM ·</text>
+    <text x="18" y="110" fill="#94A3B8" font-size="12.2" class="f-sans">Python으로 직접 조작하는 학습 앱</text>
   </g>
+  <path d="M598 119 L622 119 M615 112 L623 119 L615 126" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <path d="M598 117 L622 117 M615 110 L623 117 L615 124" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Step 3 -->
   <g transform="translate(632, 52)">
-    <rect width="256" height="130" rx="14" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.4"/>
-    <rect x="18" y="18" width="56" height="22" rx="6" fill="#F5F3FF"/>
-    <text x="46" y="33" text-anchor="middle" fill="#6D28D9" font-size="11" font-weight="700" class="f-mono">STEP 03</text>
-    <text x="18" y="64" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">AI 에이전트 · 시각 QA</text>
-    <text x="18" y="88" fill="#475569" font-size="12.5" class="f-sans">Pre-Mortem · 자동 테스트 ·</text>
-    <text x="18" y="108" fill="#475569" font-size="12.5" class="f-sans">스크린샷 기반 자가 교정 루프</text>
+    <rect width="256" height="134" rx="14" fill="#161B27" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="60" height="22" rx="6" fill="#A855F7" fill-opacity="0.18"/>
+    <text x="48" y="33" text-anchor="middle" fill="#DDD6FE" font-size="11" font-weight="700" class="f-mono">STEP 03</text>
+    <text x="18" y="66" fill="#F8FAFC" font-size="15.5" font-weight="800" class="f-sans">AI 에이전트 · 시각 QA</text>
+    <text x="18" y="90" fill="#94A3B8" font-size="12.2" class="f-sans">자동 단위·변이 테스트와</text>
+    <text x="18" y="110" fill="#94A3B8" font-size="12.2" class="f-sans">스크린샷 기반 자가 교정 루프</text>
   </g>
+  <path d="M898 119 L922 119 M915 112 L923 119 L915 126" stroke="#A855F7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <path d="M898 117 L922 117 M915 110 L923 117 L915 124" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Step 4 -->
   <g transform="translate(932, 52)">
-    <rect width="236" height="130" rx="14" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
-    <rect x="18" y="18" width="56" height="22" rx="6" fill="#FFFBEB"/>
-    <text x="46" y="33" text-anchor="middle" fill="#B45309" font-size="11" font-weight="700" class="f-mono">STEP 04</text>
-    <text x="18" y="64" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">교실 투입 &amp; 배포</text>
-    <text x="18" y="88" fill="#475569" font-size="12.5" class="f-sans">설치 부담 없는 웹·오프라인 앱,</text>
-    <text x="18" y="108" fill="#475569" font-size="12.5" class="f-sans">재사용 가능한 오픈소스 공유</text>
+    <rect width="236" height="134" rx="14" fill="#161B27" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="18" y="18" width="60" height="22" rx="6" fill="#F59E0B" fill-opacity="0.18"/>
+    <text x="48" y="33" text-anchor="middle" fill="#FCD34D" font-size="11" font-weight="700" class="f-mono">STEP 04</text>
+    <text x="18" y="66" fill="#F8FAFC" font-size="15.5" font-weight="800" class="f-sans">교실 투입 · 오픈 공유</text>
+    <text x="18" y="90" fill="#94A3B8" font-size="12.2" class="f-sans">무설치 GitHub Pages 웹 앱과</text>
+    <text x="18" y="110" fill="#94A3B8" font-size="12.2" class="f-sans">재사용 가능한 오픈소스 배포</text>
   </g>
 </svg>
