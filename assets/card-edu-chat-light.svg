@@ -1,0 +1,52 @@
+<svg width="588" height="202" viewBox="0 0 588 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="edu-chat · Edu-Chat (light)">
+  <defs>
+    <clipPath id="cClip-edu-chat-light">
+      <rect width="588" height="202" rx="16"/>
+    </clipPath>
+    <style>
+      .f-sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cClip-edu-chat-light)">
+    <rect width="588" height="202" fill="#FFFFFF"/>
+    <!-- Right Artwork Stage -->
+    <rect x="386" y="0" width="202" height="202" fill="#F8FAFC"/>
+    <line x1="386" y1="18" x2="386" y2="184" stroke="#E5EAF2" stroke-width="1"/>
+
+    <!-- Left Content -->
+    <circle cx="34" cy="34" r="4.5" fill="#D97706"/>
+    <text x="46" y="38.5" fill="#B45309" font-size="11.5" font-weight="700" class="f-sans">소크라테스식 AI 수업 채팅</text>
+
+    <text x="28" y="74" fill="#0B1220" font-size="23" font-weight="800" letter-spacing="-0.6" class="f-sans">edu-chat · Edu-Chat</text>
+    <text x="28" y="102" fill="#334155" font-size="13" font-weight="500" class="f-sans">로그인 없이 6자리 코드·QR로 입장하는</text>
+    <text x="28" y="122" fill="#64748B" font-size="12.5" font-weight="500" class="f-sans">소크라테스식 AI 튜터 수업용 채팅 플랫폼입니다.</text>
+
+    <!-- Action Link Cue -->
+    <text x="28" y="146" fill="#B45309" font-size="11.8" font-weight="700" class="f-sans">저장소 자세히 보기 ↗</text>
+
+    <!-- Crisp Tech Tags -->
+    <rect x="28" y="158" width="76" height="22" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/><text x="65.8" y="172.5" text-anchor="middle" fill="#334155" font-size="10.2" font-weight="600" class="f-mono">React 19</text>
+    <rect x="110.6" y="158" width="76" height="22" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/><text x="148.4" y="172.5" text-anchor="middle" fill="#334155" font-size="10.2" font-weight="600" class="f-mono">Firebase</text>
+    <rect x="193.2" y="158" width="61" height="22" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/><text x="223.8" y="172.5" text-anchor="middle" fill="#334155" font-size="10.2" font-weight="600" class="f-mono">Gemini</text>
+
+    <!-- Custom Visual Artwork -->
+    <g transform="translate(386, 0)">
+      <!-- Classroom 6-digit Code + AI Tutor Bubbles -->
+      <rect x="18" y="22" width="166" height="158" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <!-- Room Code Pill -->
+      <rect x="30" y="34" width="142" height="28" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+      <text x="101" y="52" text-anchor="middle" fill="#B45309" font-size="12" font-weight="800" letter-spacing="2" class="f-mono">482 910</text>
+      <!-- Chat Bubbles -->
+      <rect x="30" y="74" width="112" height="28" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="40" y="91.5" fill="#334155" font-size="9.5" font-weight="600" class="f-sans">왜 낮의 길이가 달라질까?</text>
+      <rect x="52" y="110" width="120" height="32" rx="9" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.9"/>
+      <text x="62" y="124" fill="#1D4ED8" font-size="9" font-weight="700" class="f-sans">지구의 자전축 기울기를</text>
+      <text x="62" y="136" fill="#1D4ED8" font-size="9" font-weight="700" class="f-sans">먼저 떠올려 볼까요?</text>
+      <text x="101" y="166" text-anchor="middle" fill="#94A3B8" font-size="9" font-weight="600" class="f-mono">7 Personas · KaTeX</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="586.5" height="200.5" rx="15.25" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+</svg>

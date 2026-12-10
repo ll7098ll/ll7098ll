@@ -1,52 +1,50 @@
-<svg width="1200" height="214" viewBox="0 0 1200 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How I Design and Build Pipeline (light)">
+<svg width="1200" height="212" viewBox="0 0 1200 212" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How I Design and Build Workflow (light)">
   <defs>
+    <linearGradient id="trackGrad-light" x1="62" y1="96" x2="938" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="35%" stop-color="#059669"/>
+      <stop offset="70%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
     <style>
       .f-sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
       .f-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace; }
     </style>
   </defs>
 
-  <rect width="1200" height="214" rx="18" fill="#FAFBFD" stroke="#E2E8F0" stroke-width="1.5"/>
-  <text x="30" y="38" fill="#0F172A" font-size="16" font-weight="800" class="f-sans">설계 및 제작 워크플로</text>
-  <text x="1170" y="37" text-anchor="end" fill="#94A3B8" font-size="11.5" font-weight="600" class="f-mono">Curriculum → Code → Visual QA → Classroom</text>
+  <rect width="1200" height="212" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="44" y="42" fill="#0B1220" font-size="17" font-weight="800" class="f-sans">설계 및 제작 워크플로</text>
+  <text x="1156" y="41" text-anchor="end" fill="#94A3B8" font-size="11.5" font-weight="600" class="f-mono">Curriculum  →  Code  →  Visual QA  →  Classroom</text>
 
-  <g transform="translate(28, 62)">
-    <rect width="262" height="126" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.1"/>
-    <rect x="16" y="16" width="34" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.9"/>
-    <text x="33" y="31" text-anchor="middle" fill="#1D4ED8" font-size="11.5" font-weight="800" class="f-mono">01</text>
-    <text x="60" y="32" fill="#0F172A" font-size="14" font-weight="800" class="f-sans">교육과정 · 문제 구조화</text>
-    <line x1="16" y1="50" x2="246" y2="50" stroke="#E2E8F0" stroke-width="1"/>
-    <text x="16" y="76" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">2022 개정 성취기준 분석과</text>
-    <text x="16" y="98" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">PRE-FLIGHT · Pre-Mortem 선행 설계</text>
+  <!-- Continuous Architectural Track -->
+  <line x1="62" y1="96" x2="938" y2="96" stroke="url(#trackGrad-light)" stroke-width="2" stroke-opacity="0.45"/>
+
+  <g transform="translate(44, 78)">
+    <circle cx="18" cy="18" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+    <text x="18" y="22.5" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="800" class="f-mono">01</text>
+    <text x="0" y="64" fill="#0B1220" font-size="15" font-weight="800" class="f-sans">교육과정 · 문제 구조화</text>
+    <text x="0" y="88" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">2022 개정 성취기준 분석과</text>
+    <text x="0" y="108" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">PRE-FLIGHT 선행 리스크 설계</text>
   </g>
-  <path d="M296 125 L314 125 M308 119 L315 125 L308 131" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <g transform="translate(322, 62)">
-    <rect width="262" height="126" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.1"/>
-    <rect x="16" y="16" width="34" height="22" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.9"/>
-    <text x="33" y="31" text-anchor="middle" fill="#047857" font-size="11.5" font-weight="800" class="f-mono">02</text>
-    <text x="60" y="32" fill="#0F172A" font-size="14" font-weight="800" class="f-sans">3D · WASM 인터랙션 구현</text>
-    <line x1="16" y1="50" x2="246" y2="50" stroke="#E2E8F0" stroke-width="1"/>
-    <text x="16" y="76" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">React · Three.js · Rust WASM으로</text>
-    <text x="16" y="98" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">브라우저에서 직접 조작하는 학습 앱</text>
+  <g transform="translate(336, 78)">
+    <circle cx="18" cy="18" r="18" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+    <text x="18" y="22.5" text-anchor="middle" fill="#047857" font-size="12" font-weight="800" class="f-mono">02</text>
+    <text x="0" y="64" fill="#0B1220" font-size="15" font-weight="800" class="f-sans">3D · WASM 인터랙션 구현</text>
+    <text x="0" y="88" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">React · Three.js · Rust WASM으로</text>
+    <text x="0" y="108" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">브라우저에서 바로 조작하는 앱</text>
   </g>
-  <path d="M590 125 L608 125 M602 119 L609 125 L602 131" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <g transform="translate(616, 62)">
-    <rect width="262" height="126" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.1"/>
-    <rect x="16" y="16" width="34" height="22" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9"/>
-    <text x="33" y="31" text-anchor="middle" fill="#4338CA" font-size="11.5" font-weight="800" class="f-mono">03</text>
-    <text x="60" y="32" fill="#0F172A" font-size="14" font-weight="800" class="f-sans">AI 에이전트 · 시각 QA</text>
-    <line x1="16" y1="50" x2="246" y2="50" stroke="#E2E8F0" stroke-width="1"/>
-    <text x="16" y="76" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">자동 단위·변이 테스트와</text>
-    <text x="16" y="98" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">스크린샷 기반 자가 교정 루프</text>
+  <g transform="translate(628, 78)">
+    <circle cx="18" cy="18" r="18" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6"/>
+    <text x="18" y="22.5" text-anchor="middle" fill="#4338CA" font-size="12" font-weight="800" class="f-mono">03</text>
+    <text x="0" y="64" fill="#0B1220" font-size="15" font-weight="800" class="f-sans">AI 에이전트 · 시각 QA</text>
+    <text x="0" y="88" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">자동 단위·변이 테스트와</text>
+    <text x="0" y="108" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">스크린샷 기반 자가 교정 루프</text>
   </g>
-  <path d="M884 125 L902 125 M896 119 L903 125 L896 131" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <g transform="translate(910, 62)">
-    <rect width="262" height="126" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.1"/>
-    <rect x="16" y="16" width="34" height="22" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="0.9"/>
-    <text x="33" y="31" text-anchor="middle" fill="#B45309" font-size="11.5" font-weight="800" class="f-mono">04</text>
-    <text x="60" y="32" fill="#0F172A" font-size="14" font-weight="800" class="f-sans">교실 투입 · 오픈 공유</text>
-    <line x1="16" y1="50" x2="246" y2="50" stroke="#E2E8F0" stroke-width="1"/>
-    <text x="16" y="76" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">무설치 GitHub Pages 배포와</text>
-    <text x="16" y="98" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">재사용 가능한 오픈소스 공개</text>
+  <g transform="translate(920, 78)">
+    <circle cx="18" cy="18" r="18" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+    <text x="18" y="22.5" text-anchor="middle" fill="#B45309" font-size="12" font-weight="800" class="f-mono">04</text>
+    <text x="0" y="64" fill="#0B1220" font-size="15" font-weight="800" class="f-sans">교실 투입 · 오픈 공유</text>
+    <text x="0" y="88" fill="#334155" font-size="12.2" font-weight="500" class="f-sans">무설치 GitHub Pages 배포와</text>
+    <text x="0" y="108" fill="#64748B" font-size="12.2" font-weight="500" class="f-sans">재사용 가능한 오픈소스 공개</text>
   </g>
 </svg>

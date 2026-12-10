@@ -1,7 +1,11 @@
-<svg width="1200" height="104" viewBox="0 0 1200 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ll7098ll Colophon Footer (light)">
+<svg width="1200" height="106" viewBox="0 0 1200 106" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ll7098ll Colophon (light)">
   <defs>
-    <clipPath id="footClip-light">
-      <rect width="1200" height="104" rx="16"/>
+    <linearGradient id="fBg-light" x1="0" y1="0" x2="1200" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF3FA"/>
+    </linearGradient>
+    <clipPath id="fClip-light">
+      <rect width="1200" height="106" rx="18"/>
     </clipPath>
     <style>
       .f-sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
@@ -9,15 +13,15 @@
     </style>
   </defs>
 
-  <g clip-path="url(#footClip-light)">
-    <rect width="1200" height="104" fill="#FAFBFD"/>
-    <!-- Subtle topographic contour echoes -->
-    <path d="M-20 82 Q 220 44, 520 76 T 1220 58" stroke="#CBD5E1" stroke-width="1.2" fill="none" opacity="0.65"/>
-    <path d="M-20 94 Q 300 62, 660 88 T 1220 76" stroke="#E2E8F0" stroke-width="1.2" fill="none" opacity="0.9"/>
+  <g clip-path="url(#fClip-light)">
+    <rect width="1200" height="106" fill="url(#fBg-light)"/>
+    <!-- Subtle Topographic Colophon Lines -->
+    <path d="M-20 84 Q 260 40, 580 78 T 1220 56" stroke="#CBD5E1" stroke-width="1" fill="none" opacity="0.45"/>
+    <path d="M-20 96 Q 340 64, 700 90 T 1220 76" stroke="#E2E8F0" stroke-width="1" fill="none" opacity="0.7"/>
 
-    <text x="600" y="45" text-anchor="middle" fill="#0F172A" font-size="15.5" font-weight="800" class="f-sans">교실의 호기심을 코드와 3D, Rust, 그리고 AI로 연결합니다.</text>
-    <text x="600" y="69" text-anchor="middle" fill="#64748B" font-size="11.8" font-weight="600" class="f-mono">ll7098ll · Interactive Learning Labs · Curriculum Engineering · Autonomous AI Tools</text>
+    <text x="600" y="46" text-anchor="middle" fill="#0B1220" font-size="16" font-weight="800" letter-spacing="-0.3" class="f-sans">교실의 호기심을 코드와 3D, Rust, 그리고 AI로 연결합니다.</text>
+    <text x="600" y="70" text-anchor="middle" fill="#64748B" font-size="11.5" font-weight="600" class="f-mono">ll7098ll  ·  Interactive Learning Labs  ·  Curriculum Engineering  ·  Autonomous AI Tools</text>
 
-    <rect x="0.75" y="0.75" width="1198.5" height="102.5" rx="15.25" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="104.5" rx="17.25" stroke="#E2E8F0" stroke-width="1.5"/>
   </g>
 </svg>

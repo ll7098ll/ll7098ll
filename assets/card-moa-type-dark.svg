@@ -1,0 +1,52 @@
+<svg width="588" height="202" viewBox="0 0 588 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="moa-type · 모아 (dark)">
+  <defs>
+    <clipPath id="cClip-moa-type-dark">
+      <rect width="588" height="202" rx="16"/>
+    </clipPath>
+    <style>
+      .f-sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cClip-moa-type-dark)">
+    <rect width="588" height="202" fill="#161B22"/>
+    <!-- Right Artwork Stage -->
+    <rect x="386" y="0" width="202" height="202" fill="#1A212B"/>
+    <line x1="386" y1="18" x2="386" y2="184" stroke="#252D38" stroke-width="1"/>
+
+    <!-- Left Content -->
+    <circle cx="34" cy="34" r="4.5" fill="#8B7CF6"/>
+    <text x="46" y="38.5" fill="#B4A3FF" font-size="11.5" font-weight="700" class="f-sans">Rust WebAssembly 활자 공방</text>
+
+    <text x="28" y="74" fill="#F0F6FC" font-size="23" font-weight="800" letter-spacing="-0.6" class="f-sans">moa-type · 모아</text>
+    <text x="28" y="102" fill="#C9D1D9" font-size="13" font-weight="500" class="f-sans">서버 없이 100% Rust WASM(Leptos)으로</text>
+    <text x="28" y="122" fill="#8B949E" font-size="12.5" font-weight="500" class="f-sans">11,172자 한글 TrueType(.ttf)을 직접 짓습니다.</text>
+
+    <!-- Action Link Cue -->
+    <text x="28" y="146" fill="#B4A3FF" font-size="11.8" font-weight="700" class="f-sans">라이브 앱 바로 열기 ↗</text>
+
+    <!-- Crisp Tech Tags -->
+    <rect x="28" y="158" width="47" height="22" rx="6" fill="#1A212B" stroke="#2B3340" stroke-width="0.9"/><text x="51.4" y="172.5" text-anchor="middle" fill="#C9D1D9" font-size="10.2" font-weight="600" class="f-mono">Rust</text>
+    <rect x="81.8" y="158" width="47" height="22" rx="6" fill="#1A212B" stroke="#2B3340" stroke-width="0.9"/><text x="105.2" y="172.5" text-anchor="middle" fill="#C9D1D9" font-size="10.2" font-weight="600" class="f-mono">WASM</text>
+    <rect x="135.6" y="158" width="76" height="22" rx="6" fill="#1A212B" stroke="#2B3340" stroke-width="0.9"/><text x="173.4" y="172.5" text-anchor="middle" fill="#C9D1D9" font-size="10.2" font-weight="600" class="f-mono">TrueType</text>
+
+    <!-- Custom Visual Artwork -->
+    <g transform="translate(386, 0)">
+      <!-- Hangul Foundry Specimen Tile -->
+      <rect x="18" y="22" width="166" height="158" rx="12" fill="#161B22" stroke="#2B3340" stroke-width="1"/>
+      <line x1="18" y1="74" x2="184" y2="74" stroke="#252D38" stroke-dasharray="3 3"/>
+      <line x1="18" y1="138" x2="184" y2="138" stroke="#42357A" stroke-width="1"/>
+      <line x1="101" y1="22" x2="101" y2="180" stroke="#252D38" stroke-dasharray="3 3"/>
+      <text x="101" y="124" text-anchor="middle" fill="#F0F6FC" font-size="80" font-weight="800" class="f-sans">글</text>
+      <line x1="60" y1="68" x2="94" y2="68" stroke="#8B7CF6" stroke-width="1.3"/>
+      <circle cx="60" cy="68" r="3" fill="#161B22" stroke="#8B7CF6" stroke-width="1.5"/>
+      <rect x="91" y="65" width="6" height="6" rx="1" fill="#8B7CF6"/>
+      <rect x="134" y="135" width="6" height="6" rx="1" fill="#58A6FF"/>
+      <rect x="30" y="148" width="142" height="22" rx="6" fill="#1D1936" stroke="#42357A" stroke-width="0.9"/>
+      <text x="101" y="162.5" text-anchor="middle" fill="#B4A3FF" font-size="9.5" font-weight="700" class="f-mono">11,172 Hangul · .ttf</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="586.5" height="200.5" rx="15.25" stroke="#2B3340" stroke-width="1.5"/>
+  </g>
+</svg>

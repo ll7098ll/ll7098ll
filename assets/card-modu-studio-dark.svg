@@ -1,0 +1,56 @@
+<svg width="588" height="202" viewBox="0 0 588 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="modu-studio · Modu (dark)">
+  <defs>
+    <clipPath id="cClip-modu-studio-dark">
+      <rect width="588" height="202" rx="16"/>
+    </clipPath>
+    <style>
+      .f-sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cClip-modu-studio-dark)">
+    <rect width="588" height="202" fill="#161B22"/>
+    <!-- Right Artwork Stage -->
+    <rect x="386" y="0" width="202" height="202" fill="#1A212B"/>
+    <line x1="386" y1="18" x2="386" y2="184" stroke="#252D38" stroke-width="1"/>
+
+    <!-- Left Content -->
+    <circle cx="34" cy="34" r="4.5" fill="#8B7CF6"/>
+    <text x="46" y="38.5" fill="#B4A3FF" font-size="11.5" font-weight="700" class="f-sans">모듈형 UI · AI 명세 스튜디오</text>
+
+    <text x="28" y="74" fill="#F0F6FC" font-size="23" font-weight="800" letter-spacing="-0.6" class="f-sans">modu-studio · Modu</text>
+    <text x="28" y="102" fill="#C9D1D9" font-size="13" font-weight="500" class="f-sans">블록처럼 화면을 조립하고 React 코드와</text>
+    <text x="28" y="122" fill="#8B949E" font-size="12.5" font-weight="500" class="f-sans">DESIGN.md · AI 스킬 패키지를 생성합니다.</text>
+
+    <!-- Action Link Cue -->
+    <text x="28" y="146" fill="#B4A3FF" font-size="11.8" font-weight="700" class="f-sans">라이브 앱 바로 열기 ↗</text>
+
+    <!-- Crisp Tech Tags -->
+    <rect x="28" y="158" width="76" height="22" rx="6" fill="#1A212B" stroke="#2B3340" stroke-width="0.9"/><text x="65.8" y="172.5" text-anchor="middle" fill="#C9D1D9" font-size="10.2" font-weight="600" class="f-mono">React 19</text>
+    <rect x="110.6" y="158" width="76" height="22" rx="6" fill="#1A212B" stroke="#2B3340" stroke-width="0.9"/><text x="148.4" y="172.5" text-anchor="middle" fill="#C9D1D9" font-size="10.2" font-weight="600" class="f-mono">Tailwind</text>
+    <rect x="193.2" y="158" width="68" height="22" rx="6" fill="#1A212B" stroke="#2B3340" stroke-width="0.9"/><text x="227.4" y="172.5" text-anchor="middle" fill="#C9D1D9" font-size="10.2" font-weight="600" class="f-mono">AI Spec</text>
+
+    <!-- Custom Visual Artwork -->
+    <g transform="translate(386, 0)">
+      <!-- Modular Wireframe + Token Output -->
+      <rect x="18" y="22" width="166" height="158" rx="12" fill="#161B22" stroke="#2B3340" stroke-width="1"/>
+      <!-- Mini Window Bar -->
+      <circle cx="32" cy="36" r="2.8" fill="#3D4655"/>
+      <circle cx="42" cy="36" r="2.8" fill="#3D4655"/>
+      <circle cx="52" cy="36" r="2.8" fill="#3D4655"/>
+      <line x1="18" y1="48" x2="184" y2="48" stroke="#252D38" stroke-width="1"/>
+      <!-- Modular Bento Blocks -->
+      <rect x="30" y="58" width="66" height="44" rx="7" fill="#1D1936" stroke="#42357A" stroke-width="1"/>
+      <rect x="104" y="58" width="68" height="20" rx="5" fill="#132238" stroke="#1F4A85" stroke-width="0.9"/>
+      <rect x="104" y="84" width="68" height="18" rx="5" fill="#0F291E" stroke="#1F5A3A" stroke-width="0.9"/>
+      <rect x="30" y="110" width="142" height="24" rx="6" fill="#1A212B" stroke="#2B3340" stroke-width="0.9"/>
+      <text x="101" y="125.5" text-anchor="middle" fill="#C9D1D9" font-size="9" font-weight="700" class="f-mono">React + DESIGN.md</text>
+      <!-- Export Badge -->
+      <rect x="52" y="144" width="98" height="22" rx="6" fill="#8B7CF6"/>
+      <text x="101" y="158.5" text-anchor="middle" fill="#FFFFFF" font-size="9.2" font-weight="700" class="f-mono">Export Skill ZIP</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="586.5" height="200.5" rx="15.25" stroke="#2B3340" stroke-width="1.5"/>
+  </g>
+</svg>

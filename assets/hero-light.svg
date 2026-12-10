@@ -1,142 +1,214 @@
-<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ll7098ll Profile Hero Banner (light)">
+<svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ll7098ll Editorial Studio Hero (light)">
   <defs>
-    <pattern id="draftGrid-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" fill-opacity="0.55"/>
+    <linearGradient id="hBg-light" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#EEF3FA"/>
+    </linearGradient>
+    <radialGradient id="hWashA-light" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#DBEAFE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hWashB-light" cx="92%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#D1FAE5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D1FAE5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hWashC-light" cx="58%" cy="76%" r="36%">
+      <stop offset="0%" stop-color="#E0E7FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E0E7FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hDots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" fill-opacity="0.65"/>
     </pattern>
-    <clipPath id="heroClip-light">
-      <rect width="1200" height="340" rx="18"/>
+    <filter id="elevLg-light" x="-18%" y="-18%" width="136%" height="146%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <filter id="elevMd-light" x="-18%" y="-18%" width="136%" height="146%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <clipPath id="hClip-light">
+      <rect width="1200" height="400" rx="22"/>
     </clipPath>
     <style>
       .f-sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
       .f-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace; }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes floatSlowAlt {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(4px); }
+      }
+      .float-a { animation: floatSlow 6.5s ease-in-out infinite; }
+      .float-b { animation: floatSlowAlt 7.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .float-a, .float-b { animation: none; }
+      }
     </style>
   </defs>
 
-  <g clip-path="url(#heroClip-light)">
-    <rect width="1200" height="340" fill="#FAFBFD"/>
-    <!-- Right architectural studio drafting grid -->
-    <rect x="740" y="0" width="460" height="340" fill="url(#draftGrid-light)"/>
-    <line x1="740" y1="24" x2="740" y2="316" stroke="#E2E8F0" stroke-width="1"/>
+  <g clip-path="url(#hClip-light)">
+    <!-- Luminous Architectural Canvas -->
+    <rect width="1200" height="400" fill="url(#hBg-light)"/>
+    <rect width="1200" height="400" fill="url(#hWashA-light)"/>
+    <rect width="1200" height="400" fill="url(#hWashB-light)"/>
+    <rect width="1200" height="400" fill="url(#hWashC-light)"/>
+    <rect x="640" y="0" width="560" height="400" fill="url(#hDots-light)"/>
 
-    <!-- Left Editorial Identity Block -->
-    <g transform="translate(52, 42)">
-      <!-- Quiet live indicator pill -->
-      <rect x="0" y="0" width="324" height="28" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-      <circle cx="16" cy="14" r="4" fill="#059669"/>
-      <text x="29" y="18.2" fill="#334155" font-size="11.8" font-weight="600" class="f-sans">교육과정 연구 · 인터랙티브 3D 실험실 · AI 창작 도구</text>
+    <!-- Subtle Drafting Hairlines on Canvas -->
+    <line x1="640" y1="0" x2="640" y2="400" stroke="#E5EAF2" stroke-width="1"/>
+    <circle cx="640" cy="48" r="3" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <circle cx="640" cy="352" r="3" fill="#F7F9FC" stroke="#CBD5E1" stroke-width="1.2"/>
 
-      <!-- Display Name -->
-      <text x="0" y="92" fill="#0F172A" font-size="54" font-weight="800" letter-spacing="-1.6" class="f-sans">ll7098ll</text>
-      <text x="206" y="88" fill="#64748B" font-size="15.5" font-weight="600" class="f-mono">/ Byeongmin Lee</text>
+    <!-- LEFT EDITORIAL COMPOSITION -->
+    <g transform="translate(58, 46)">
+      <!-- Bespoke Minimal Monogram + Identity -->
+      <rect x="0" y="0" width="28" height="28" rx="8" fill="#0B1220"/>
+      <path d="M9.5 8.5 V19.5 H18.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="19" cy="10" r="2.1" fill="#2563EB"/>
+      <text x="38" y="19" fill="#334155" font-size="13" font-weight="600" class="f-sans">Byeongmin Lee</text>
+      <text x="142" y="19" fill="#94A3B8" font-size="12.5" font-weight="500" class="f-mono">· EdTech &amp; AI Atelier</text>
 
-      <!-- Value Proposition -->
-      <text x="0" y="136" fill="#0F172A" font-size="19" font-weight="700" class="f-sans">교실의 호기심을 3D 실험실, 문해력 코스웨어, 그리고 AI 도구로 빚습니다.</text>
-      <text x="0" y="164" fill="#64748B" font-size="13.6" font-weight="500" class="f-sans">설치 없이 바로 쓰는 수업 앱부터 Rust WASM 활자 공방, 자율 AI 에이전트까지 직접 설계합니다.</text>
+      <!-- Monumental Handle -->
+      <text x="-2" y="102" fill="#0B1220" font-size="60" font-weight="800" letter-spacing="-2.2" class="f-sans">ll7098ll</text>
 
-      <!-- Clean Architectural Metric Bar -->
-      <g transform="translate(0, 198)">
-        <rect x="0" y="0" width="636" height="66" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <!-- Editorial 2-line Korean Headline -->
+      <text x="0" y="152" fill="#0B1220" font-size="24" font-weight="800" letter-spacing="-0.6" class="f-sans">교실의 호기심을 살아 움직이는</text>
+      <text x="0" y="184" fill="#0B1220" font-size="24" font-weight="800" letter-spacing="-0.6" class="f-sans">3D 실험실 · 코스웨어 · AI 도구로 빚습니다.</text>
 
-        <text x="24" y="29" fill="#1D4ED8" font-size="22" font-weight="800" class="f-mono">23</text>
-        <text x="24" y="49" fill="#64748B" font-size="12" font-weight="600" class="f-sans">공개 프로젝트</text>
-        <line x1="158" y1="14" x2="158" y2="52" stroke="#E2E8F0" stroke-width="1"/>
+      <!-- Quiet Grounded Subtitle -->
+      <text x="0" y="218" fill="#64748B" font-size="13.8" font-weight="500" class="f-sans">2022 개정 교육과정 연구부터 브라우저 기반 활자 공방과 자율 에이전트까지</text>
 
-        <text x="182" y="29" fill="#047857" font-size="22" font-weight="800" class="f-mono">17</text>
-        <text x="182" y="49" fill="#64748B" font-size="12" font-weight="600" class="f-sans">라이브 웹 앱</text>
-        <line x1="318" y1="14" x2="318" y2="52" stroke="#E2E8F0" stroke-width="1"/>
+      <!-- Open-Air Editorial Metrics (no heavy bounding box!) -->
+      <line x1="0" y1="246" x2="528" y2="246" stroke="#E5EAF2" stroke-width="1"/>
+      <g transform="translate(0, 266)">
+        <text x="0" y="22" fill="#0B1220" font-size="26" font-weight="800" class="f-mono">23</text>
+        <text x="42" y="18" fill="#64748B" font-size="12.5" font-weight="600" class="f-sans">공개 프로젝트</text>
+        <text x="42" y="34" fill="#94A3B8" font-size="11" class="f-mono">4 Domains</text>
 
-        <text x="342" y="29" fill="#B45309" font-size="22" font-weight="800" class="f-mono">15</text>
-        <text x="342" y="49" fill="#64748B" font-size="12" font-weight="600" class="f-sans">비공개 연구·스킬</text>
-        <line x1="486" y1="14" x2="486" y2="52" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="170" y1="4" x2="170" y2="38" stroke="#E5EAF2" stroke-width="1"/>
 
-        <text x="510" y="29" fill="#4338CA" font-size="22" font-weight="800" class="f-mono">4</text>
-        <text x="510" y="49" fill="#64748B" font-size="12" font-weight="600" class="f-sans">핵심 도메인</text>
+        <text x="192" y="22" fill="#047857" font-size="26" font-weight="800" class="f-mono">17</text>
+        <text x="234" y="18" fill="#64748B" font-size="12.5" font-weight="600" class="f-sans">라이브 웹 앱</text>
+        <text x="234" y="34" fill="#94A3B8" font-size="11" class="f-mono">Zero-Install</text>
+
+        <line x1="364" y1="4" x2="364" y2="38" stroke="#E5EAF2" stroke-width="1"/>
+
+        <text x="386" y="22" fill="#4338CA" font-size="26" font-weight="800" class="f-mono">15</text>
+        <text x="428" y="18" fill="#64748B" font-size="12.5" font-weight="600" class="f-sans">비공개 연구·스킬</text>
+        <text x="428" y="34" fill="#94A3B8" font-size="11" class="f-mono">R&amp;D Lab</text>
       </g>
     </g>
 
-    <!-- Right 2x2 Signature Craft Atlas Plates -->
-    <g transform="translate(772, 34)">
-      <!-- Registration crosshair center -->
-      <path d="M188 128 L188 144 M180 136 L196 136" stroke="#CBD5E1" stroke-width="1.2"/>
+    <!-- RIGHT SCULPTURAL STUDIO COMPOSITION: 3 Layered Optical Study Sheets -->
 
-      <!-- Plate 1: Hangul Type Foundry (moa-type) -->
-      <g transform="translate(0, 0)">
-        <rect width="180" height="128" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-        <text x="14" y="22" fill="#4338CA" font-size="10.5" font-weight="700" class="f-mono">moa-type · WASM</text>
-        <!-- Glyph guide box -->
-        <rect x="20" y="34" width="76" height="76" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-dasharray="3 3"/>
-        <line x1="58" y1="34" x2="58" y2="110" stroke="#E2E8F0" stroke-dasharray="2 3"/>
-        <line x1="20" y1="72" x2="96" y2="72" stroke="#E2E8F0" stroke-dasharray="2 3"/>
-        <text x="58" y="88" text-anchor="middle" fill="#0F172A" font-size="44" font-weight="800" class="f-sans">가</text>
-        <!-- Bezier control nodes -->
-        <line x1="34" y1="48" x2="56" y2="48" stroke="#4F46E5" stroke-width="1.2"/>
-        <circle cx="34" cy="48" r="2.8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
-        <circle cx="56" cy="48" r="2.8" fill="#4F46E5"/>
-        <circle cx="77" cy="94" r="2.8" fill="#4F46E5"/>
-        <!-- Right micro specs -->
-        <text x="108" y="56" fill="#334155" font-size="11" font-weight="700" class="f-sans">활자 공방</text>
-        <text x="108" y="74" fill="#64748B" font-size="10" class="f-mono">11,172자</text>
-        <text x="108" y="90" fill="#64748B" font-size="10" class="f-mono">.ttf</text>
-        <rect x="108" y="98" width="54" height="14" rx="4" fill="#EEF2FF"/>
-        <text x="135" y="108.5" text-anchor="middle" fill="#4338CA" font-size="9" font-weight="700" class="f-mono">Rust</text>
+    <!-- Layer 1 (Back-Right): 3D Topographic Relief Map Card (geo-ex / 3D Science Labs) -->
+    <g class="float-b" filter="url(#elevMd-light)">
+      <g transform="translate(902, 26)">
+        <rect width="262" height="176" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+        <text x="18" y="25" fill="#047857" font-size="10.5" font-weight="700" class="f-mono">geo-ex · 3D Diorama</text>
+        <text x="244" y="25" text-anchor="end" fill="#94A3B8" font-size="10" class="f-mono">165 Sites</text>
+
+        <!-- Sculpted Topographic Elevation Field -->
+        <rect x="16" y="36" width="230" height="106" rx="10" fill="#F8FAFC" stroke="#EDF2F7" stroke-width="1"/>
+        <path d="M24 132 C58 98, 92 110, 128 84 C164 58, 198 80, 238 60 L238 136 L24 136 Z" fill="#ECFDF5" opacity="0.85"/>
+        <path d="M24 132 C58 98, 92 110, 128 84 C164 58, 198 80, 238 60" stroke="#059669" stroke-width="1.6" fill="none"/>
+        <path d="M36 135 C76 108, 106 116, 142 96 C178 76, 206 94, 238 82" stroke="#059669" stroke-opacity="0.55" stroke-width="1.2" fill="none"/>
+        <path d="M54 136 C96 122, 126 126, 166 112 C196 102, 216 110, 238 104" stroke="#059669" stroke-opacity="0.32" stroke-width="1.1" fill="none"/>
+        <!-- Contour rings -->
+        <ellipse cx="96" cy="68" rx="40" ry="16" stroke="#059669" stroke-opacity="0.32" stroke-width="1.1"/>
+        <ellipse cx="100" cy="67" rx="23" ry="9.5" stroke="#059669" stroke-opacity="0.62" stroke-width="1.2"/>
+        <ellipse cx="103" cy="66" rx="9" ry="4" fill="#ECFDF5" stroke="#059669" stroke-width="1.4"/>
+        <circle cx="103" cy="66" r="2.1" fill="#059669"/>
+        <!-- Elevation pin -->
+        <line x1="103" y1="66" x2="132" y2="50" stroke="#047857" stroke-width="1"/>
+        <rect x="132" y="42" width="52" height="16" rx="4" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="0.9"/>
+        <text x="158" y="53" text-anchor="middle" fill="#047857" font-size="8.8" font-weight="700" class="f-mono">1,947m</text>
+
+        <text x="18" y="161" fill="#334155" font-size="11.2" font-weight="700" class="f-sans">지형 · 천문 · 열 · 기상 3D</text>
+        <text x="244" y="161" text-anchor="end" fill="#047857" font-size="10.2" font-weight="700" class="f-mono">Three.js</text>
       </g>
+    </g>
 
-      <!-- Plate 2: Topographic 3D Science Lab (geo-ex / labs) -->
-      <g transform="translate(196, 0)">
-        <rect width="180" height="128" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-        <text x="14" y="22" fill="#047857" font-size="10.5" font-weight="700" class="f-mono">3D Labs · WebGL</text>
-        <!-- Topographic contour illustration -->
-        <rect x="14" y="34" width="152" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
-        <ellipse cx="78" cy="66" rx="54" ry="22" stroke="#059669" stroke-opacity="0.35" stroke-width="1.2"/>
-        <ellipse cx="82" cy="64" rx="36" ry="15" stroke="#059669" stroke-opacity="0.6" stroke-width="1.3"/>
-        <ellipse cx="86" cy="63" rx="18" ry="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
-        <circle cx="88" cy="63" r="2.6" fill="#059669"/>
-        <path d="M126 52 L144 44 M144 44 L154 44" stroke="#047857" stroke-width="1"/>
-        <text x="14" y="114" fill="#334155" font-size="11" font-weight="700" class="f-sans">지형·천문·기상 3D</text>
-        <text x="166" y="114" text-anchor="end" fill="#047857" font-size="10" font-weight="700" class="f-mono">6 Labs</text>
+    <!-- Layer 2 (Centerpiece Foreground-Left): Hangul Type Specimen Card (moa-type · Rust WASM) -->
+    <g class="float-a" filter="url(#elevLg-light)">
+      <g transform="translate(662, 58)">
+        <rect width="252" height="284" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.1"/>
+        <!-- Top specimen header -->
+        <circle cx="20" cy="24" r="4" fill="#4F46E5"/>
+        <text x="31" y="28" fill="#0B1220" font-size="11.5" font-weight="700" class="f-mono">moa-type</text>
+        <rect x="178" y="14" width="58" height="20" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9"/>
+        <text x="207" y="27.5" text-anchor="middle" fill="#4338CA" font-size="9.5" font-weight="700" class="f-mono">WASM</text>
+
+        <!-- Monumental Hangul Glyph Construction Frame -->
+        <rect x="18" y="46" width="216" height="168" rx="12" fill="#F8FAFC" stroke="#EDF2F7" stroke-width="1"/>
+        <!-- Metric typographic grid -->
+        <line x1="18" y1="88" x2="234" y2="88" stroke="#E2E8F0" stroke-dasharray="3 3"/>
+        <line x1="18" y1="130" x2="234" y2="130" stroke="#E2E8F0" stroke-dasharray="2 3"/>
+        <line x1="18" y1="176" x2="234" y2="176" stroke="#BFDBFE" stroke-width="1"/>
+        <line x1="126" y1="46" x2="126" y2="214" stroke="#E2E8F0" stroke-dasharray="3 3"/>
+
+        <!-- Sculptural Hangul Glyph -->
+        <text x="126" y="164" text-anchor="middle" fill="#0B1220" font-size="108" font-weight="800" class="f-sans">한</text>
+
+        <!-- Precision Bezier Handles & Anchor Nodes -->
+        <line x1="72" y1="90" x2="118" y2="90" stroke="#2563EB" stroke-width="1.4"/>
+        <circle cx="72" cy="90" r="3.6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+        <rect x="114.5" y="86.5" width="7" height="7" rx="1.5" fill="#2563EB"/>
+
+        <line x1="150" y1="126" x2="184" y2="104" stroke="#4F46E5" stroke-width="1.4"/>
+        <circle cx="184" cy="104" r="3.6" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6"/>
+        <rect x="146.5" y="122.5" width="7" height="7" rx="1.5" fill="#4F46E5"/>
+
+        <rect x="88" y="172.5" width="7" height="7" rx="1.5" fill="#2563EB"/>
+        <rect x="160" y="172.5" width="7" height="7" rx="1.5" fill="#2563EB"/>
+
+        <!-- Metric labels (left-aligned, never clipped!) -->
+        <text x="26" y="61" fill="#94A3B8" font-size="8.5" class="f-mono">EM 1000</text>
+        <text x="26" y="191" fill="#1D4ED8" font-size="8.5" font-weight="700" class="f-mono">BASELINE</text>
+
+        <!-- Specimen Footer -->
+        <text x="20" y="240" fill="#0B1220" font-size="13.5" font-weight="800" class="f-sans">브라우저 한글 활자 공방</text>
+        <text x="20" y="260" fill="#64748B" font-size="11" class="f-mono">100% Rust · 11,172자 .ttf</text>
       </g>
+    </g>
 
-      <!-- Plate 3: Curriculum & Timetable (jjabom / read-x) -->
-      <g transform="translate(0, 144)">
-        <rect width="180" height="128" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-        <text x="14" y="22" fill="#1D4ED8" font-size="10.5" font-weight="700" class="f-mono">jjabom · read-x</text>
-        <!-- Timetable / Curriculum matrix -->
-        <g transform="translate(14, 34)">
-          <rect x="0" y="0" width="46" height="18" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.8"/>
-          <rect x="52" y="0" width="46" height="18" rx="4" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
-          <rect x="104" y="0" width="48" height="18" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+    <!-- Layer 3 (Foreground Bottom-Right): Classroom Timetable & AI Sheet (jjabom / edu-chat) -->
+    <g filter="url(#elevLg-light)">
+      <g transform="translate(902, 218)">
+        <rect width="262" height="154" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.1"/>
+        <circle cx="20" cy="24" r="4" fill="#2563EB"/>
+        <text x="31" y="28" fill="#0B1220" font-size="11.5" font-weight="700" class="f-mono">jjabom · edu-chat</text>
+        <text x="244" y="28" text-anchor="end" fill="#1D4ED8" font-size="10" font-weight="700" class="f-mono">Classroom</text>
 
-          <rect x="0" y="24" width="46" height="18" rx="4" fill="#FFFBEB" stroke="#FDE68A" stroke-width="0.8"/>
-          <rect x="52" y="24" width="46" height="18" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.8"/>
-          <rect x="104" y="24" width="48" height="18" rx="4" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.8"/>
+        <!-- Clean Modular Timetable Blocks -->
+        <g transform="translate(18, 42)">
+          <rect x="0" y="0" width="70" height="22" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.9"/>
+          <text x="35" y="14.5" text-anchor="middle" fill="#1D4ED8" font-size="9.5" font-weight="700" class="f-sans">국어 · 문해</text>
 
-          <rect x="0" y="48" width="98" height="14" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
-          <rect x="104" y="48" width="48" height="14" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.8"/>
+          <rect x="78" y="0" width="70" height="22" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.9"/>
+          <text x="113" y="14.5" text-anchor="middle" fill="#047857" font-size="9.5" font-weight="700" class="f-sans">과학 3D</text>
+
+          <rect x="156" y="0" width="70" height="22" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="0.9"/>
+          <text x="191" y="14.5" text-anchor="middle" fill="#B45309" font-size="9.5" font-weight="700" class="f-sans">자율시간</text>
+
+          <rect x="0" y="30" width="110" height="22" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9"/>
+          <text x="55" y="44.5" text-anchor="middle" fill="#4338CA" font-size="9.5" font-weight="700" class="f-sans">소크라테스 AI 튜터</text>
+
+          <rect x="118" y="30" width="108" height="22" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+          <text x="172" y="44.5" text-anchor="middle" fill="#334155" font-size="9.5" font-weight="700" class="f-mono">HWPX · XLSX</text>
         </g>
-        <text x="14" y="114" fill="#334155" font-size="11" font-weight="700" class="f-sans">학사·시간표·문해력</text>
-        <text x="166" y="114" text-anchor="end" fill="#1D4ED8" font-size="10" font-weight="700" class="f-mono">HWPX</text>
-      </g>
 
-      <!-- Plate 4: AI Tutor & Agent Pipeline (edu-chat / specforge) -->
-      <g transform="translate(196, 144)">
-        <rect width="180" height="128" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-        <text x="14" y="22" fill="#B45309" font-size="10.5" font-weight="700" class="f-mono">AI · Simulation</text>
-        <!-- Structured Node Graph -->
-        <rect x="14" y="34" width="152" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
-        <path d="M48 65 C70 65, 70 49, 92 49" stroke="#2563EB" stroke-width="1.5" fill="none"/>
-        <path d="M48 65 C70 65, 70 81, 92 81" stroke="#D97706" stroke-width="1.5" fill="none"/>
-        <path d="M114 49 C126 49, 126 65, 138 65" stroke="#4F46E5" stroke-width="1.5" fill="none"/>
-        <path d="M114 81 C126 81, 126 65, 138 65" stroke="#4F46E5" stroke-width="1.5" fill="none"/>
-        <rect x="24" y="56" width="24" height="18" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
-        <rect x="92" y="40" width="22" height="18" rx="5" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
-        <rect x="92" y="72" width="22" height="18" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
-        <rect x="138" y="56" width="20" height="18" rx="5" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.2"/>
-        <text x="14" y="114" fill="#334155" font-size="11" font-weight="700" class="f-sans">AI 튜터 · 스튜디오</text>
-        <text x="166" y="114" text-anchor="end" fill="#B45309" font-size="10" font-weight="700" class="f-mono">10 Apps</text>
+        <line x1="18" y1="110" x2="244" y2="110" stroke="#E5EAF2" stroke-width="1"/>
+        <text x="18" y="133" fill="#334155" font-size="11.5" font-weight="700" class="f-sans">학사·시간표·수업 플랫폼</text>
+        <text x="244" y="133" text-anchor="end" fill="#94A3B8" font-size="10.5" class="f-mono">7 Apps</text>
       </g>
     </g>
 
-    <!-- Crisp Outer Border -->
-    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.25" stroke="#E2E8F0" stroke-width="1.5"/>
+    <!-- Crisp Outer Rim -->
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="21.25" stroke="#E2E8F0" stroke-width="1.5"/>
   </g>
 </svg>

@@ -3,28 +3,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="ll7098ll Profile Banner" src="./assets/hero-light.svg" width="100%" />
+  <img alt="ll7098ll Editorial Studio Banner" src="./assets/hero-light.svg" width="100%" />
 </picture>
 
 <br/>
 
 <p>
-  <a href="#교육과정문해력교실"><b>교육과정·문해력·교실</b> (7)</a>
+  <a href="#대표-프로젝트"><b>대표 프로젝트</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#3d-과학지리-실험실"><b>3D 과학·지리 실험실</b> (6)</a>
+  <a href="#교육과정문해력교실">교육과정·문해력 (7)</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#체험형-시뮬레이션게임"><b>체험형 시뮬레이션</b> (4)</a>
+  <a href="#3d-과학지리-실험실">3D 과학·지리 (6)</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#ai창작개발-도구"><b>AI·창작·개발 도구</b> (6)</a>
+  <a href="#체험형-시뮬레이션게임">시뮬레이션 (4)</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#ai창작개발-도구">AI·창작 도구 (6)</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/byeongmin-lee/"><b>LinkedIn ↗</b></a>
 </p>
-
-<a href="https://www.linkedin.com/in/byeongmin-lee/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-byeongmin--lee-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF&labelColor=1F2937" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-byeongmin--lee-F8FAFC?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2" />
-    <img alt="LinkedIn — byeongmin-lee" src="https://img.shields.io/badge/LinkedIn-byeongmin--lee-F8FAFC?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2" />
-  </picture>
-</a>
 
 </div>
 
@@ -32,88 +28,21 @@
 
 ## 대표 프로젝트
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/jjabom">jjabom (짜봄)</a></h3>
-      <p>초등학교 <b>학사일정 · 교과 시수 · 학교자율시간 · 전담시간표</b>를 한 번에 편성하는 브라우저 앱. 편집 가능한 <b>한글(HWPX) · 엑셀(XLSX)</b> 출력을 지원합니다.</p>
-      <p>
-        <a href="https://ll7098ll.github.io/jjabom/"><b>라이브 앱 열기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>JavaScript</code> <code>HWPX · XLSX</code> <code>Zero-Install</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/moa-type">moa-type (MOA Type · 모아)</a></h3>
-      <p>서버도 설치도 없이 <b>100% Rust WebAssembly(Leptos)</b>로 브라우저에서 <b>11,172자 한글 TrueType(<code>.ttf</code>)</b>을 직접 짓는 활자 공방입니다.</p>
-      <p>
-        <a href="https://ll7098ll.github.io/moa-type/"><b>라이브 앱 열기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>Rust</code> <code>WASM</code> <code>TrueType .ttf</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/read-x">read-x (리드엑스)</a></h3>
-      <p>읽는 방법을 배우는 <b>초등 1~6학년 문해력 코스웨어</b> — 진단·배치·읽기·쓰기·교사 검토·보호자 공개·학원 운영을 하나로 연결합니다.</p>
-      <p>
-        <a href="https://ll7098ll.github.io/read-x/"><b>체험판 열기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>Courseware</code> <code>React</code> <code>TypeScript</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/edu-chat">edu-chat (Edu-Chat)</a></h3>
-      <p>로그인 없이 <b>6자리 코드 · QR</b>로 즉시 입장하는 <b>소크라테스식 AI 튜터</b>(7종 페르소나 · KaTeX · 교사 관제) 수업용 실시간 채팅 플랫폼입니다.</p>
-      <p>
-        <a href="https://github.com/ll7098ll/edu-chat"><b>저장소 보기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>React 19</code> <code>Firebase</code> <code>Gemini · KaTeX</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/geo-ex">geo-ex (지형 탐험가)</a></h3>
-      <p>세계와 한국의 <b>165개 지질 명소</b>를 3D 디오라마 · 등고선 · 지질 단면으로 직접 회전하고 절단하며 탐구하는 지구과학 웹 플랫폼입니다.</p>
-      <p>
-        <a href="https://ll7098ll.github.io/geo-ex/"><b>라이브 앱 열기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>Three.js</code> <code>WebGL · GLSL</code> <code>165 Sites</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/modu-studio">modu-studio (Modu Studio)</a></h3>
-      <p>블록처럼 화면을 조립하고 <b>모듈형 UI/UX 디자인 · 멀티모달 AI 명세</b>(React · DESIGN.md · Skill ZIP)를 생성하는 웹 스튜디오입니다.</p>
-      <p>
-        <a href="https://ll7098ll.github.io/modu-studio/"><b>라이브 앱 열기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>React 19</code> <code>TypeScript</code> <code>AI Spec</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/math-learning-atlas-kr">math-learning-atlas-kr</a></h3>
-      <p><b>2022 개정 초·중·고 수학 성취기준 435개</b>의 목표·과제·개념 연결 구조를 분석한 교육과정 연구와 정적 웹 포털입니다.</p>
-      <p>
-        <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>웹 포털 열기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>Python</code> <code>2022 교육과정</code> <code>435 Standards</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ll7098ll/literacy-textbook">literacy-textbook</a></h3>
-      <p>초등 6학년 문해력 교과서 <b>「읽고 생각하고 표현하고」</b> &amp; 교사용 지도서 — 5대 장르 × 16층위 80차시 · 86단위 성취 위계 쇼케이스입니다.</p>
-      <p>
-        <a href="https://ll7098ll.github.io/literacy-textbook/"><b>웹 쇼케이스 열기 ↗</b></a>
-        &nbsp;·&nbsp;
-        <code>7단계 GRR</code> <code>80차시</code> <code>86단위 위계</code>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://ll7098ll.github.io/jjabom/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jjabom-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-jjabom-light.svg" /><img alt="jjabom — 초등 학사일정·시수·전담시간표 스튜디오" src="./assets/card-jjabom-light.svg" width="49%" /></picture></a>&nbsp;<a href="https://ll7098ll.github.io/moa-type/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-moa-type-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-moa-type-light.svg" /><img alt="moa-type — Rust WebAssembly 한글 활자 공방" src="./assets/card-moa-type-light.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://ll7098ll.github.io/geo-ex/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-geo-ex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-geo-ex-light.svg" /><img alt="geo-ex — 지형 탐험가 3D 지질 명소" src="./assets/card-geo-ex-light.svg" width="49%" /></picture></a>&nbsp;<a href="https://ll7098ll.github.io/read-x/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-read-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-read-x-light.svg" /><img alt="read-x — 초등 1~6학년 문해력 코스웨어" src="./assets/card-read-x-light.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ll7098ll/edu-chat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-edu-chat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-edu-chat-light.svg" /><img alt="edu-chat — 소크라테스식 AI 수업 채팅" src="./assets/card-edu-chat-light.svg" width="49%" /></picture></a>&nbsp;<a href="https://ll7098ll.github.io/modu-studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-modu-studio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-modu-studio-light.svg" /><img alt="modu-studio — 모듈형 UI·AI 명세 스튜디오" src="./assets/card-modu-studio-light.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <sub>카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 교육과정 연구 포털 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 교과서 쇼케이스 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
+</p>
 
 ---
 
@@ -124,7 +53,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.svg" />
-  <img alt="ll7098ll Project Ecosystem Atlas" src="./assets/ecosystem-light.svg" width="100%" />
+  <img alt="ll7098ll Project Index Atlas" src="./assets/ecosystem-light.svg" width="100%" />
 </picture>
 
 </div>
@@ -197,7 +126,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
-  <img alt="How I Design and Build Pipeline" src="./assets/pipeline-light.svg" width="100%" />
+  <img alt="How I Design and Build Workflow" src="./assets/pipeline-light.svg" width="100%" />
 </picture>
 
 </div>
@@ -227,7 +156,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="ll7098ll Footer" src="./assets/footer-light.svg" width="100%" />
+  <img alt="ll7098ll Colophon" src="./assets/footer-light.svg" width="100%" />
 </picture>
 
 </div>
