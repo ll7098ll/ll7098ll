@@ -8,25 +8,18 @@
 
 <br/>
 
-<p>
-  <a href="#대표-프로젝트"><b>대표 프로젝트</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#교육과정문해력교실">교육과정·문해력 (7)</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#3d-과학지리-실험실">3D 과학·지리 (6)</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#체험형-시뮬레이션게임">시뮬레이션 (4)</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#ai창작개발-도구">AI·창작 도구 (6)</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/byeongmin-lee/"><b>LinkedIn ↗</b></a>
-</p>
+[![Curriculum & Classroom](https://img.shields.io/badge/📚_교육과정·문해력·교실-7_Projects-2563EB?style=for-the-badge)](#-교육과정--문해력--교실-플랫폼)
+[![3D Virtual Labs](https://img.shields.io/badge/🧪_3D_과학·지리_실험실-6_Projects-059669?style=for-the-badge)](#-3d-과학--지리-인터랙티브-실험실)
+[![Simulations & Games](https://img.shields.io/badge/🎮_체험형_시뮬레이션-4_Projects-D97706?style=for-the-badge)](#-체험형-시뮬레이션--사회--에듀게임)
+[![AI & Creative Tools](https://img.shields.io/badge/🤖_AI·창작·개발_도구-6_Projects-4F46E5?style=for-the-badge)](#-ai-에이전트--창작--개발-도구)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-byeongmin--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/byeongmin-lee/)
 
 </div>
 
 ---
 
-## 대표 프로젝트
+## ⭐ 대표 프로젝트 쇼케이스 (Featured Highlights)
 
 <p align="center">
   <a href="https://ll7098ll.github.io/jjabom/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jjabom-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-jjabom-light.svg" /><img alt="jjabom — 초등 학사일정·시수·전담시간표 스튜디오" src="./assets/card-jjabom-light.svg" width="49%" /></picture></a>&nbsp;<a href="https://ll7098ll.github.io/moa-type/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-moa-type-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-moa-type-light.svg" /><img alt="moa-type — Rust WebAssembly 한글 활자 공방" src="./assets/card-moa-type-light.svg" width="49%" /></picture></a>
@@ -41,12 +34,12 @@
 </p>
 
 <p align="center">
-  <sub>카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 교육과정 연구 포털 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 교과서 쇼케이스 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
+  <sub>🚀 카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 🧭 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 📘 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
 </p>
 
 ---
 
-## 프로젝트 생태계 한눈에 보기
+## 🗺️ 프로젝트 생태계 한눈에 보기
 
 <div align="center">
 
@@ -60,66 +53,66 @@
 
 ---
 
-## 전체 공개 프로젝트 (23 Public Projects)
+## 📂 전체 공개 프로젝트 카탈로그 (23 Public Projects)
 
-### 교육과정·문해력·교실
+### 📚 교육과정 · 문해력 · 교실 플랫폼
 
-| 프로젝트 | 핵심 내용 | 실행 · 스택 |
+| 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| [**jjabom**](https://github.com/ll7098ll/jjabom) | 초등학교 학사일정 · 교과 시수 · 학교자율시간 · 전담시간표 편성 브라우저 앱 (한글·엑셀 출력) | [**라이브 앱 ↗**](https://ll7098ll.github.io/jjabom/) · `JavaScript` `HWPX` |
-| [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 배치 · 읽기 · 쓰기 · 교사 검토 · 운영 통합 | [**체험판 ↗**](https://ll7098ll.github.io/read-x/) · `React` `Courseware` |
-| [**edu-chat**](https://github.com/ll7098ll/edu-chat) | 6자리 코드·QR로 즉시 입장하는 소크라테스식 AI 튜터 기반 초·중등 수업용 실시간 채팅 플랫폼 | `React 19` `Firebase` `AI Tutor` |
-| [**math-learning-atlas-kr**](https://github.com/ll7098ll/math-learning-atlas-kr) | 2022 개정 초·중·고 수학 성취기준 435개 분석, 목표·과제·개념 연결 연구와 정적 웹 포털 | [**웹 포털 ↗**](https://ll7098ll.github.io/math-learning-atlas-kr/) · `Python` |
-| [**literacy-textbook**](https://github.com/ll7098ll/literacy-textbook) | 초등 6학년 문해력 교과서 「읽고 생각하고 표현하고」 및 교사용 지도서 · 86단위 성취 위계 | [**쇼케이스 ↗**](https://ll7098ll.github.io/literacy-textbook/) · `7단계 GRR` |
-| [**literacy**](https://github.com/ll7098ll/literacy) | 초등 5·6학년 AI 문해력 진단 및 학습 스마트 코스웨어 (Smart Literacy LMS) | `TypeScript` `Firebase` `LMS` |
-| [**prism**](https://github.com/ll7098ll/prism) | 국가 교육과정 기반 생성형 AI 인터랙티브 스토리텔링 교과서 플랫폼 | `TypeScript` `Gemini API` |
+| 🗓️ [**jjabom**](https://github.com/ll7098ll/jjabom) | 초등학교 학사일정 · 교과 시수 · 학교자율시간 · 전담시간표 편성 브라우저 앱 (한글·엑셀 출력) · [**라이브 앱 ↗**](https://ll7098ll.github.io/jjabom/) | ![Export](https://img.shields.io/badge/Export-HWPX_%2B_XLSX-A32A53?style=flat-square) |
+| 📖 [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 배치 · 읽기 · 쓰기 · 교사 검토 · 운영 통합 · [**체험판 ↗**](https://ll7098ll.github.io/read-x/) | ![Courseware](https://img.shields.io/badge/Courseware-초1~6-2563EB?style=flat-square) |
+| 💬 [**edu-chat**](https://github.com/ll7098ll/edu-chat) | 6자리 코드·QR로 즉시 입장하는 소크라테스식 AI 튜터 기반 초·중등 수업용 실시간 채팅 플랫폼 | ![AI Chat](https://img.shields.io/badge/AI_Tutor-React_19-0284C7?style=flat-square) |
+| 🧭 [**math-learning-atlas-kr**](https://github.com/ll7098ll/math-learning-atlas-kr) | 2022 개정 초·중·고 수학 성취기준 435개 분석 및 개념 연결 연구 · [**웹 포털 ↗**](https://ll7098ll.github.io/math-learning-atlas-kr/) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| 📘 [**literacy-textbook**](https://github.com/ll7098ll/literacy-textbook) | 초등 6학년 문해력 교과서 「읽고 생각하고 표현하고」 및 교사용 지도서 · 86단위 성취 위계 · [**웹 쇼케이스 ↗**](https://ll7098ll.github.io/literacy-textbook/) | ![Textbook](https://img.shields.io/badge/7단계_GRR-교과서_설계-1D4ED8?style=flat-square) |
+| 🧠 [**literacy**](https://github.com/ll7098ll/literacy) | 초등 5·6학년 AI 문해력 진단 및 학습 스마트 코스웨어 (Smart Literacy LMS) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| 🌈 [**prism**](https://github.com/ll7098ll/prism) | 국가 교육과정 기반 생성형 AI 인터랙티브 스토리텔링 교과서 플랫폼 | ![React](https://img.shields.io/badge/AI_Textbook-TypeScript-4F46E5?style=flat-square) |
 
-### 3D 과학·지리 실험실
+### 🧪 3D 과학 · 지리 인터랙티브 실험실
 
-| 프로젝트 | 핵심 내용 | 실행 · 스택 |
+| 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| [**geo-ex**](https://github.com/ll7098ll/geo-ex) | 세계와 한국의 165개 지질 명소를 3D 디오라마 · 등고선 · 지질 단면으로 탐구 | [**라이브 앱 ↗**](https://ll7098ll.github.io/geo-ex/) · `Three.js` `GLSL` |
-| [**wildfire**](https://github.com/ll7098ll/wildfire) | Three.js · 세포 자동자 · Rothermel 확산 모델 기반 3D 광역 산불 발화·확산 관제 시뮬레이션 | [**라이브 앱 ↗**](https://ll7098ll.github.io/wildfire/) · `Three.js` `TypeScript` |
-| [**heat-lab**](https://github.com/ll7098ll/heat-lab) | 초등 5학년 과학 「열의 이동(전도·대류·복사)」 3D 인터랙티브 가상 실험실 | [**라이브 앱 ↗**](https://ll7098ll.github.io/heat-lab/) · `Three.js` `Physics` |
-| [**weather-lab**](https://github.com/ll7098ll/weather-lab) | 초등 5학년 과학 「날씨와 우리 생활」 온도 · 습도 · 기압 3D 가상 실험실 | [**라이브 앱 ↗**](https://ll7098ll.github.io/weather-lab/) · `Three.js` `Weather` |
-| [**seasons-virtual-lab**](https://github.com/ll7098ll/seasons-virtual-lab) | 초등 6학년 과학 「계절의 변화」 태양 고도 · 남중고도 · 낮의 길이 인터랙티브 천문 실험실 | [**라이브 앱 ↗**](https://ll7098ll.github.io/seasons-virtual-lab/) · `Astronomy` |
-| [**earth-spin-orbit**](https://github.com/ll7098ll/earth-spin-orbit) | 초등 6학년 과학 「지구의 운동」 지구 자전·공전 3D/2D 천체 가상 실험실 | [**라이브 앱 ↗**](https://ll7098ll.github.io/earth-spin-orbit/) · `React` `Three.js` |
+| 🏔️ [**geo-ex**](https://github.com/ll7098ll/geo-ex) | 세계와 한국의 165개 지질 명소를 3D 디오라마 · 등고선 · 지질 단면으로 탐구 · [**라이브 앱 ↗**](https://ll7098ll.github.io/geo-ex/) | ![Three.js](https://img.shields.io/badge/Three.js-WebGL_3D-059669?style=flat-square) |
+| 🔥 [**wildfire**](https://github.com/ll7098ll/wildfire) | Three.js · 세포 자동자 · Rothermel 확산 모델 기반 3D 광역 산불 발화·확산 관제 시뮬레이터 · [**라이브 앱 ↗**](https://ll7098ll.github.io/wildfire/) | ![Simulation](https://img.shields.io/badge/Rothermel-3D_Sim-DC2626?style=flat-square) |
+| 🌡️ [**heat-lab**](https://github.com/ll7098ll/heat-lab) | 초등 5학년 과학 「열의 이동(전도·대류·복사)」 3D 인터랙티브 가상 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/heat-lab/) | ![JS](https://img.shields.io/badge/JavaScript-3D_Lab-0D9488?style=flat-square) |
+| 🌦️ [**weather-lab**](https://github.com/ll7098ll/weather-lab) | 초등 5학년 과학 「날씨와 우리 생활」 온도·습도·기압 3D 가상 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/weather-lab/) | ![JS](https://img.shields.io/badge/JavaScript-3D_Lab-0284C7?style=flat-square) |
+| ☀️ [**seasons-virtual-lab**](https://github.com/ll7098ll/seasons-virtual-lab) | 초등 6학년 과학 「계절의 변화」 태양 고도 · 남중고도 · 낮의 길이 인터랙티브 천문 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/seasons-virtual-lab/) | ![Astronomy](https://img.shields.io/badge/Astronomy-Interactive-D97706?style=flat-square) |
+| 🌍 [**earth-spin-orbit**](https://github.com/ll7098ll/earth-spin-orbit) | 초등 6학년 과학 「지구의 운동」 지구 자전·공전 3D/2D 천체 가상 실험실 · [**라이브 앱 ↗**](https://ll7098ll.github.io/earth-spin-orbit/) | ![3D/2D](https://img.shields.io/badge/3D%2F2D_Orbit-Virtual_Lab-2563EB?style=flat-square) |
 
-### 체험형 시뮬레이션·게임
+### 🎮 체험형 시뮬레이션 · 사회 · 에듀게임
 
-| 프로젝트 | 핵심 내용 | 실행 · 스택 |
+| 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| [**stock-school**](https://github.com/ll7098ll/stock-school) | 뉴스 분석과 모의 매매로 배우는 초·중등 실전 금융투자 교육 시뮬레이터 | [**라이브 앱 ↗**](https://ll7098ll.github.io/stock-school/) · `TypeScript` `Firebase` |
-| [**Safety-Craft**](https://github.com/ll7098ll/Safety-Craft) | 3D 복셀 기반 초등 캠핑 안전 서바이벌 교육 게임 | [**플레이 ↗**](https://ll7098ll.github.io/Safety-Craft/) · `Three.js` `Voxel 3D` |
-| [**seabom-patrol**](https://github.com/ll7098ll/seabom-patrol) | 지도와 지역 데이터를 읽고 순찰차 배치를 비교·토의하는 사회과 수업용 웹 앱 | [**라이브 앱 ↗**](https://ll7098ll.github.io/seabom-patrol/) · `React` `Vite` |
-| [**lol-manager**](https://github.com/ll7098ll/lol-manager) | LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임 | [**플레이 ↗**](https://ll7098ll.github.io/lol-manager/) · `TypeScript` `Zustand` |
+| 📈 [**stock-school**](https://github.com/ll7098ll/stock-school) | 뉴스 분석과 모의 매매로 배우는 초·중등 실전 금융투자 교육 시뮬레이터 · [**라이브 앱 ↗**](https://ll7098ll.github.io/stock-school/) | ![TypeScript](https://img.shields.io/badge/FinEd-TypeScript-B45309?style=flat-square) |
+| ⛺ [**Safety-Craft**](https://github.com/ll7098ll/Safety-Craft) | 3D 복셀 기반 초등 캠핑 안전 서바이벌 교육 게임 · [**라이브 플레이 ↗**](https://ll7098ll.github.io/Safety-Craft/) | ![Voxel 3D](https://img.shields.io/badge/Voxel_3D-Safety_Game-EA580C?style=flat-square) |
+| 🚓 [**seabom-patrol**](https://github.com/ll7098ll/seabom-patrol) | 지도와 지역 데이터를 읽고 순찰차 배치를 비교·토의하는 사회과 수업용 웹 앱 · [**라이브 앱 ↗**](https://ll7098ll.github.io/seabom-patrol/) | ![Social](https://img.shields.io/badge/Data_Map-사회과_탐구-0F766E?style=flat-square) |
+| 🏆 [**lol-manager**](https://github.com/ll7098ll/lol-manager) | LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임 · [**라이브 플레이 ↗**](https://ll7098ll.github.io/lol-manager/) | ![TypeScript](https://img.shields.io/badge/Match_Engine-TypeScript-7C2D12?style=flat-square) |
 
-### AI·창작·개발 도구
+### 🤖 AI 에이전트 · 창작 · 개발 도구
 
-| 프로젝트 | 핵심 내용 | 실행 · 스택 |
+| 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| [**moa-type**](https://github.com/ll7098ll/moa-type) | 서버 없이 100% Rust WebAssembly(Leptos)로 11,172자 한글 TrueType(`.ttf`)을 짓는 활자 공방 | [**라이브 앱 ↗**](https://ll7098ll.github.io/moa-type/) · `Rust` `WASM` |
-| [**modu-studio**](https://github.com/ll7098ll/modu-studio) | 블록형 UI/UX 디자인과 멀티모달 AI 명세(Spec) 제작 스튜디오 | [**라이브 앱 ↗**](https://ll7098ll.github.io/modu-studio/) · `React 19` `Tailwind` |
-| [**prompt-studio**](https://github.com/ll7098ll/prompt-studio) | 화면 조립과 디자인 토큰 · 프롬프트 패키지(ZIP) 내보내기를 지원하는 한국어 UI 설계 편집기 | [**라이브 앱 ↗**](https://ll7098ll.github.io/prompt-studio/) · `Next.js` `TypeScript` |
-| [**specforge**](https://github.com/ll7098ll/specforge) | 명세 분해 · 적대적 Pytest · 자가 치유 · AST 변이 테스트 · Big-O 프로파일링 멀티 에이전트 팩토리 | `Python` `Multi-Agent` |
-| [**face-blur-desktop**](https://github.com/ll7098ll/face-blur-desktop) | InsightFace SCRFD 기반 오프라인 얼굴 감지 · 일괄 블러 · EXIF 제거 Windows 데스크톱 앱 | `Python` `ONNX Runtime` |
-| [**motion-graphics-skill**](https://github.com/ll7098ll/motion-graphics-skill) | React / Remotion 60fps 모션 그래픽 기획 · 마스터 프롬프트 · 코드 자동 생성 에이전트 스킬 | `TypeScript` `Remotion` |
+| ✒️ [**moa-type**](https://github.com/ll7098ll/moa-type) | 서버 없이 100% Rust WebAssembly(Leptos)로 11,172자 한글 TrueType(`.ttf`)을 직접 짓는 활자 공방 · [**라이브 앱 ↗**](https://ll7098ll.github.io/moa-type/) | ![Rust](https://img.shields.io/badge/Rust-WASM_Leptos-DEA584?style=flat-square&logo=rust&logoColor=white) |
+| 🧩 [**modu-studio**](https://github.com/ll7098ll/modu-studio) | 블록형 UI/UX 디자인과 멀티모달 AI 명세(Spec) 제작 스튜디오 · [**라이브 앱 ↗**](https://ll7098ll.github.io/modu-studio/) | ![TypeScript](https://img.shields.io/badge/UI_Studio-React_19-7C3AED?style=flat-square) |
+| 🎨 [**prompt-studio**](https://github.com/ll7098ll/prompt-studio) | 화면 조립과 디자인 토큰 · 프롬프트 패키지(ZIP) 내보내기를 지원하는 한국어 UI 설계 편집기 · [**라이브 앱 ↗**](https://ll7098ll.github.io/prompt-studio/) | ![TypeScript](https://img.shields.io/badge/UI_Editor-Next.js-6D28D9?style=flat-square) |
+| ⚙️ [**specforge**](https://github.com/ll7098ll/specforge) | 명세 분해 · 적대적 Pytest · 자가 치유 · AST 변이 테스트 · Big-O 프로파일링 멀티 에이전트 파이프라인 | ![Python](https://img.shields.io/badge/Python-Autonomous_AI-7C3AED?style=flat-square&logo=python&logoColor=white) |
+| 🛡️ [**face-blur-desktop**](https://github.com/ll7098ll/face-blur-desktop) | InsightFace SCRFD 기반 오프라인 얼굴 감지 · 일괄 블러 · EXIF 제거 Windows 데스크톱 앱 | ![Privacy](https://img.shields.io/badge/InsightFace-Offline_App-4338CA?style=flat-square) |
+| 🎬 [**motion-graphics-skill**](https://github.com/ll7098ll/motion-graphics-skill) | React / Remotion 60fps 모션 그래픽 기획 · 마스터 프롬프트 · 코드 자동 생성 에이전트 스킬 | ![Remotion](https://img.shields.io/badge/Remotion_4.x-60fps_Skill-9333EA?style=flat-square) |
 
 ---
 
-## 비공개 연구 · 현장 운영 & 에이전트 스킬 랩 (15 Private Repos)
+## 🔒 비공개 연구 · 현장 운영 & 에이전트 스킬 랩 (15 Private Repos)
 
 공개 프로젝트 외에도 학교 현장 실무, 학술 연구, AI 코딩 에이전트 자동화를 위한 내부 시스템을 지속 연구·운영하고 있습니다.
 
 | 연구 영역 | 주요 구축 시스템 |
 | :--- | :--- |
-| **학교 현장 · IB PYP 플랫폼** | IB PYP 7단계 UOI 탐구 단원 플래너 · AI 학습지 파싱 통지표 생성기 · 초등 학급 경영 LMS · GAS 기반 학교 온라인 교무실 대시보드 |
-| **학술 연구 · 교원 연수 자동화** | 다라운드 전문가 델파이 합의·통계(CVR·IQR) 조사 시스템 · Workshop-as-Code(OOXML 모핑 PPT + GAS 라이브 연수 플랫폼) 블루프린트 |
-| **전용 AI 에이전트 스킬 생태계** | 교육학 논문 15-에이전트 · HWP/HWPX 공공·모던 문서 엔진 · 키노트 모핑 PPT CLI · PRE-FLIGHT Go/No-Go 감사기 · 마중물 질문·문해력 교재·연수 DOCX 빌더 |
+| **🏫 학교 현장 · IB PYP 플랫폼** | IB PYP 7단계 UOI 탐구 단원 플래너 · AI 학습지 파싱 통지표 생성기 · 초등 학급 경영 LMS · GAS 기반 학교 온라인 교무실 대시보드 |
+| **📊 학술 연구 · 교원 연수 자동화** | 다라운드 전문가 델파이 합의·통계(CVR·IQR) 조사 시스템 · Workshop-as-Code(OOXML 모핑 PPT + GAS 라이브 연수 플랫폼) 블루프린트 |
+| **🧠 전용 AI 에이전트 스킬 생태계** | 교육학 논문 15-에이전트 · HWP/HWPX 공공·모던 문서 엔진 · 키노트 모핑 PPT CLI · PRE-FLIGHT Go/No-Go 감사기 · 마중물 질문·문해력 교재·연수 DOCX 빌더 |
 
 ---
 
-## 설계 및 제작 워크플로
+## 🔄 설계 및 제작 워크플로 (Build Pipeline)
 
 <div align="center">
 
@@ -133,19 +126,31 @@
 
 ---
 
-## 기술 스택
+## 🛠️ 기술 스택 (Tech Stack)
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=light" />
-  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=light" />
-</picture>
+<a href="https://skillicons.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=light" />
+    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=light" />
+  </picture>
+</a>
 
 <br/><br/>
 
-`TypeScript` · `React` · `Next.js` · `Vite` · `Three.js / WebGL` · `Tailwind CSS` · `Rust / WebAssembly` · `Python` · `Firebase` · `Google Apps Script` · `Remotion`
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js_%2F_WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust_%2F_WASM-DEA584?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
+![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square&logo=react&logoColor=white)
 
 </div>
 
