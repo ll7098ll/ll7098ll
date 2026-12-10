@@ -130,27 +130,11 @@
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=light" />
-    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,threejs,tailwind,rust,wasm,python,nodejs,firebase,git,githubactions&perline=7&theme=light" />
-  </picture>
-</a>
-
-<br/><br/>
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js_%2F_WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust_%2F_WASM-DEA584?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
-![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square&logo=react&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+  <img alt="ll7098ll Tech Stack — TypeScript, JavaScript, React, Next.js, Vite, Three.js, Tailwind, Remotion, Rust, WebAssembly, Python, Node.js, Firebase, Apps Script, Git, GitHub Actions" src="./assets/tech-stack-light.svg" width="100%" />
+</picture>
 
 </div>
 
