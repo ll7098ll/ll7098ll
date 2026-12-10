@@ -1,0 +1,52 @@
+<svg width="1200" height="214" viewBox="0 0 1200 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How I Design and Build Pipeline (dark)">
+  <defs>
+    <style>
+      .f-sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="214" rx="18" fill="#11161F" stroke="#30363D" stroke-width="1.5"/>
+  <text x="30" y="38" fill="#F0F6FC" font-size="16" font-weight="800" class="f-sans">설계 및 제작 워크플로</text>
+  <text x="1170" y="37" text-anchor="end" fill="#6E7681" font-size="11.5" font-weight="600" class="f-mono">Curriculum → Code → Visual QA → Classroom</text>
+
+  <g transform="translate(28, 62)">
+    <rect width="262" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.1"/>
+    <rect x="16" y="16" width="34" height="22" rx="6" fill="#132238" stroke="#1F4A85" stroke-width="0.9"/>
+    <text x="33" y="31" text-anchor="middle" fill="#79C0FF" font-size="11.5" font-weight="800" class="f-mono">01</text>
+    <text x="60" y="32" fill="#F0F6FC" font-size="14" font-weight="800" class="f-sans">교육과정 · 문제 구조화</text>
+    <line x1="16" y1="50" x2="246" y2="50" stroke="#2A313C" stroke-width="1"/>
+    <text x="16" y="76" fill="#C9D1D9" font-size="12.2" font-weight="500" class="f-sans">2022 개정 성취기준 분석과</text>
+    <text x="16" y="98" fill="#8B949E" font-size="12.2" font-weight="500" class="f-sans">PRE-FLIGHT · Pre-Mortem 선행 설계</text>
+  </g>
+  <path d="M296 125 L314 125 M308 119 L315 125 L308 131" stroke="#444C56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(322, 62)">
+    <rect width="262" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.1"/>
+    <rect x="16" y="16" width="34" height="22" rx="6" fill="#0F291E" stroke="#1F5A3A" stroke-width="0.9"/>
+    <text x="33" y="31" text-anchor="middle" fill="#56D364" font-size="11.5" font-weight="800" class="f-mono">02</text>
+    <text x="60" y="32" fill="#F0F6FC" font-size="14" font-weight="800" class="f-sans">3D · WASM 인터랙션 구현</text>
+    <line x1="16" y1="50" x2="246" y2="50" stroke="#2A313C" stroke-width="1"/>
+    <text x="16" y="76" fill="#C9D1D9" font-size="12.2" font-weight="500" class="f-sans">React · Three.js · Rust WASM으로</text>
+    <text x="16" y="98" fill="#8B949E" font-size="12.2" font-weight="500" class="f-sans">브라우저에서 직접 조작하는 학습 앱</text>
+  </g>
+  <path d="M590 125 L608 125 M602 119 L609 125 L602 131" stroke="#444C56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(616, 62)">
+    <rect width="262" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.1"/>
+    <rect x="16" y="16" width="34" height="22" rx="6" fill="#1D1936" stroke="#42357A" stroke-width="0.9"/>
+    <text x="33" y="31" text-anchor="middle" fill="#B4A3FF" font-size="11.5" font-weight="800" class="f-mono">03</text>
+    <text x="60" y="32" fill="#F0F6FC" font-size="14" font-weight="800" class="f-sans">AI 에이전트 · 시각 QA</text>
+    <line x1="16" y1="50" x2="246" y2="50" stroke="#2A313C" stroke-width="1"/>
+    <text x="16" y="76" fill="#C9D1D9" font-size="12.2" font-weight="500" class="f-sans">자동 단위·변이 테스트와</text>
+    <text x="16" y="98" fill="#8B949E" font-size="12.2" font-weight="500" class="f-sans">스크린샷 기반 자가 교정 루프</text>
+  </g>
+  <path d="M884 125 L902 125 M896 119 L903 125 L896 131" stroke="#444C56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(910, 62)">
+    <rect width="262" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.1"/>
+    <rect x="16" y="16" width="34" height="22" rx="6" fill="#2A200D" stroke="#634814" stroke-width="0.9"/>
+    <text x="33" y="31" text-anchor="middle" fill="#E3B341" font-size="11.5" font-weight="800" class="f-mono">04</text>
+    <text x="60" y="32" fill="#F0F6FC" font-size="14" font-weight="800" class="f-sans">교실 투입 · 오픈 공유</text>
+    <line x1="16" y1="50" x2="246" y2="50" stroke="#2A313C" stroke-width="1"/>
+    <text x="16" y="76" fill="#C9D1D9" font-size="12.2" font-weight="500" class="f-sans">무설치 GitHub Pages 배포와</text>
+    <text x="16" y="98" fill="#8B949E" font-size="12.2" font-weight="500" class="f-sans">재사용 가능한 오픈소스 공개</text>
+  </g>
+</svg>
