@@ -8,10 +8,10 @@
 
 <br/>
 
-[![Curriculum & Classroom](https://img.shields.io/badge/📚_교육과정·문해력·교실-7_Projects-2563EB?style=for-the-badge)](#-교육과정--문해력--교실-플랫폼)
+[![Curriculum & Classroom](https://img.shields.io/badge/📚_교육과정·문해력·교실-8_Projects-2563EB?style=for-the-badge)](#-교육과정--문해력--교실-플랫폼)
 [![3D Virtual Labs](https://img.shields.io/badge/🧪_3D_과학·지리_실험실-6_Projects-059669?style=for-the-badge)](#-3d-과학--지리-인터랙티브-실험실)
 [![Simulations & Games](https://img.shields.io/badge/🎮_체험형_시뮬레이션-4_Projects-D97706?style=for-the-badge)](#-체험형-시뮬레이션--사회--에듀게임)
-[![AI & Creative Tools](https://img.shields.io/badge/🤖_AI·창작·개발_도구-6_Projects-4F46E5?style=for-the-badge)](#-ai-에이전트--창작--개발-도구)
+[![AI & Data Tools](https://img.shields.io/badge/🤖_AI·데이터·창작·개발-7_Projects-4F46E5?style=for-the-badge)](#-ai-에이전트--데이터--창작--개발-도구)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-byeongmin--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/byeongmin-lee/)
 
@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <sub>🚀 카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 🧭 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 📘 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
+  <sub>🚀 카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 📡 <a href="https://ll7098ll.github.io/k-epass/"><b>k-epass ↗</b></a> · 🗂️ <a href="https://ll7098ll.github.io/literacy-atlas/"><b>literacy-atlas ↗</b></a> · 🧭 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 📘 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
 </p>
 
 ---
@@ -53,15 +53,16 @@
 
 ---
 
-## 📂 전체 공개 프로젝트 카탈로그 (23 Public Projects)
+## 📂 전체 공개 프로젝트 카탈로그 (25 Public Projects)
 
 ### 📚 교육과정 · 문해력 · 교실 플랫폼
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
-| 🗓️ [**jjabom**](https://github.com/ll7098ll/jjabom) | 초등학교 학사일정 · 교과 시수 · 학교자율시간 · 전담시간표 편성 브라우저 앱 (한글·엑셀 출력) · [**라이브 앱 ↗**](https://ll7098ll.github.io/jjabom/) | ![Export](https://img.shields.io/badge/Export-HWPX_%2B_XLSX-A32A53?style=flat-square) |
-| 📖 [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 배치 · 읽기 · 쓰기 · 교사 검토 · 운영 통합 · [**체험판 ↗**](https://ll7098ll.github.io/read-x/) | ![Courseware](https://img.shields.io/badge/Courseware-초1~6-2563EB?style=flat-square) |
-| 💬 [**edu-chat**](https://github.com/ll7098ll/edu-chat) | 6자리 코드·QR로 즉시 입장하는 소크라테스식 AI 튜터 기반 초·중등 수업용 실시간 채팅 플랫폼 | ![AI Chat](https://img.shields.io/badge/AI_Tutor-React_19-0284C7?style=flat-square) |
+| 🗓️ [**jjabom**](https://github.com/ll7098ll/jjabom) | 초등학교 학사일정 · 교과 시수 · 학교자율시간 · 전담시간표 편성 브라우저 앱 (한글·엑셀·ZIP 출력) · [**라이브 앱 ↗**](https://ll7098ll.github.io/jjabom/) | ![Export](https://img.shields.io/badge/Export-HWPX_%2B_XLSX-A32A53?style=flat-square) |
+| 📖 [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 읽기 294편 · 모의고사 12종 · 쓰기 · 교사 검토 · 학원 운영 통합 · [**체험판 ↗**](https://ll7098ll.github.io/read-x/) · [**서비스 ↗**](https://read-x.web.app) | ![Courseware](https://img.shields.io/badge/Courseware-초1~6-2563EB?style=flat-square) |
+| 🗂️ [**literacy-atlas**](https://github.com/ll7098ll/literacy-atlas) | 2022 개정 초·중·고 국어과 성취기준 257개 교사용 해설 · 사고 기능 36개 · 갈래별 예문 30편 문해력 도감 · [**라이브 앱 ↗**](https://ll7098ll.github.io/literacy-atlas/) | ![Curriculum](https://img.shields.io/badge/2022_국어-257_성취기준-1D4ED8?style=flat-square) |
+| 💬 [**edu-chat**](https://github.com/ll7098ll/edu-chat) | 6자리 코드·QR로 즉시 입장하는 소크라테스식 AI 튜터(Firebase AI Logic) 기반 초·중등 수업용 실시간 채팅 플랫폼 | ![AI Chat](https://img.shields.io/badge/AI_Tutor-React_19-0284C7?style=flat-square) |
 | 🧭 [**math-learning-atlas-kr**](https://github.com/ll7098ll/math-learning-atlas-kr) | 2022 개정 초·중·고 수학 성취기준 435개 분석 및 개념 연결 연구 · [**웹 포털 ↗**](https://ll7098ll.github.io/math-learning-atlas-kr/) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | 📘 [**literacy-textbook**](https://github.com/ll7098ll/literacy-textbook) | 초등 6학년 문해력 교과서 「읽고 생각하고 표현하고」 및 교사용 지도서 · 86단위 성취 위계 · [**웹 쇼케이스 ↗**](https://ll7098ll.github.io/literacy-textbook/) | ![Textbook](https://img.shields.io/badge/7단계_GRR-교과서_설계-1D4ED8?style=flat-square) |
 | 🧠 [**literacy**](https://github.com/ll7098ll/literacy) | 초등 5·6학년 AI 문해력 진단 및 학습 스마트 코스웨어 (Smart Literacy LMS) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
@@ -87,10 +88,11 @@
 | 🚓 [**seabom-patrol**](https://github.com/ll7098ll/seabom-patrol) | 지도와 지역 데이터를 읽고 순찰차 배치를 비교·토의하는 사회과 수업용 웹 앱 · [**라이브 앱 ↗**](https://ll7098ll.github.io/seabom-patrol/) | ![Social](https://img.shields.io/badge/Data_Map-사회과_탐구-0F766E?style=flat-square) |
 | 🏆 [**lol-manager**](https://github.com/ll7098ll/lol-manager) | LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임 · [**라이브 플레이 ↗**](https://ll7098ll.github.io/lol-manager/) | ![TypeScript](https://img.shields.io/badge/Match_Engine-TypeScript-7C2D12?style=flat-square) |
 
-### 🤖 AI 에이전트 · 창작 · 개발 도구
+### 🤖 AI 에이전트 · 데이터 · 창작 · 개발 도구
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
+| 📡 [**k-epass**](https://github.com/ll7098ll/k-epass) | 국내외 42개 교육정책 채널 실시간 수집 · 60fps 키워드 지식 연결망 · 6대 챕터 동향 보고서 (Zero API Key) · [**라이브 대시보드 ↗**](https://ll7098ll.github.io/k-epass/) | ![FastAPI](https://img.shields.io/badge/FastAPI-42_Channels-009688?style=flat-square&logo=fastapi&logoColor=white) |
 | ✒️ [**moa-type**](https://github.com/ll7098ll/moa-type) | 서버 없이 100% Rust WebAssembly(Leptos)로 11,172자 한글 TrueType(`.ttf`)을 직접 짓는 활자 공방 · [**라이브 앱 ↗**](https://ll7098ll.github.io/moa-type/) | ![Rust](https://img.shields.io/badge/Rust-WASM_Leptos-DEA584?style=flat-square&logo=rust&logoColor=white) |
 | 🧩 [**modu-studio**](https://github.com/ll7098ll/modu-studio) | 블록형 UI/UX 디자인과 멀티모달 AI 명세(Spec) 제작 스튜디오 · [**라이브 앱 ↗**](https://ll7098ll.github.io/modu-studio/) | ![TypeScript](https://img.shields.io/badge/UI_Studio-React_19-7C3AED?style=flat-square) |
 | 🎨 [**prompt-studio**](https://github.com/ll7098ll/prompt-studio) | 화면 조립과 디자인 토큰 · 프롬프트 패키지(ZIP) 내보내기를 지원하는 한국어 UI 설계 편집기 · [**라이브 앱 ↗**](https://ll7098ll.github.io/prompt-studio/) | ![TypeScript](https://img.shields.io/badge/UI_Editor-Next.js-6D28D9?style=flat-square) |
