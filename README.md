@@ -10,7 +10,7 @@
 
 [![Curriculum & Classroom](https://img.shields.io/badge/📚_교육과정·문해력·교실-8_Projects-2563EB?style=for-the-badge)](#-교육과정--문해력--교실-플랫폼)
 [![3D Virtual Labs](https://img.shields.io/badge/🧪_3D_과학·지리_실험실-6_Projects-059669?style=for-the-badge)](#-3d-과학--지리-인터랙티브-실험실)
-[![Simulations & Games](https://img.shields.io/badge/🎮_체험형_시뮬레이션-4_Projects-D97706?style=for-the-badge)](#-체험형-시뮬레이션--사회--에듀게임)
+[![Simulations & Games](https://img.shields.io/badge/🎮_체험형_시뮬레이션-5_Projects-D97706?style=for-the-badge)](#-체험형-시뮬레이션--사회--에듀게임)
 [![AI & Data Tools](https://img.shields.io/badge/🤖_AI·데이터·창작·개발-7_Projects-4F46E5?style=for-the-badge)](#-ai-에이전트--데이터--창작--개발-도구)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-byeongmin--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/byeongmin-lee/)
@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <sub>🚀 카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 📡 <a href="https://ll7098ll.github.io/k-epass/"><b>k-epass ↗</b></a> · 🗂️ <a href="https://ll7098ll.github.io/literacy-atlas/"><b>literacy-atlas ↗</b></a> · 🧭 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 📘 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
+  <sub>🚀 카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 🌍 <a href="https://ll7098ll.github.io/climate-expedition/"><b>climate-expedition ↗</b></a> · 📡 <a href="https://ll7098ll.github.io/k-epass/"><b>k-epass ↗</b></a> · 🗂️ <a href="https://ll7098ll.github.io/literacy-atlas/"><b>literacy-atlas ↗</b></a> · 🧭 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 📘 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
 </p>
 
 ---
@@ -53,7 +53,7 @@
 
 ---
 
-## 📂 전체 공개 프로젝트 카탈로그 (25 Public Projects)
+## 📂 전체 공개 프로젝트 카탈로그 (26 Public Projects)
 
 ### 📚 교육과정 · 문해력 · 교실 플랫폼
 
@@ -83,6 +83,7 @@
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
+| 🌍 [**climate-expedition**](https://github.com/ll7098ll/climate-expedition) | 세계 10개 지역을 탐험하는 3D 기후 게임과 초등 5·6학년·중학교 사회 6차시 수업 패키지 (PPT 90장·워크북 28면·오프라인 ZIP) · [**라이브 앱 ↗**](https://ll7098ll.github.io/climate-expedition/) | ![3D Climate](https://img.shields.io/badge/Three.js-3D_기후_원정-0EA5E9?style=flat-square) |
 | 📈 [**stock-school**](https://github.com/ll7098ll/stock-school) | 뉴스 분석과 모의 매매로 배우는 초·중등 실전 금융투자 교육 시뮬레이터 · [**라이브 앱 ↗**](https://ll7098ll.github.io/stock-school/) | ![TypeScript](https://img.shields.io/badge/FinEd-TypeScript-B45309?style=flat-square) |
 | ⛺ [**Safety-Craft**](https://github.com/ll7098ll/Safety-Craft) | 3D 복셀 기반 초등 캠핑 안전 서바이벌 교육 게임 · [**라이브 플레이 ↗**](https://ll7098ll.github.io/Safety-Craft/) | ![Voxel 3D](https://img.shields.io/badge/Voxel_3D-Safety_Game-EA580C?style=flat-square) |
 | 🚓 [**seabom-patrol**](https://github.com/ll7098ll/seabom-patrol) | 지도와 지역 데이터를 읽고 순찰차 배치를 비교·토의하는 사회과 수업용 웹 앱 · [**라이브 앱 ↗**](https://ll7098ll.github.io/seabom-patrol/) | ![Social](https://img.shields.io/badge/Data_Map-사회과_탐구-0F766E?style=flat-square) |
@@ -102,14 +103,15 @@
 
 ---
 
-## 🔒 비공개 연구 · 현장 운영 & 에이전트 스킬 랩 (15 Private Repos)
+## 🔒 비공개 연구 · 현장 운영 & 에이전트 스킬 랩 (18 Private Repos)
 
-공개 프로젝트 외에도 학교 현장 실무, 학술 연구, AI 코딩 에이전트 자동화를 위한 내부 시스템을 지속 연구·운영하고 있습니다.
+공개 프로젝트 외에도 학교 현장 실무, 학술 연구, 지역 통계·설화 3D 시뮬레이션, AI 코딩 에이전트 자동화를 위한 내부 시스템을 지속 연구·운영하고 있습니다.
 
 | 연구 영역 | 주요 구축 시스템 |
 | :--- | :--- |
 | **🏫 학교 현장 · IB PYP 플랫폼** | IB PYP 7단계 UOI 탐구 단원 플래너 · AI 학습지 파싱 통지표 생성기 · 초등 학급 경영 LMS · GAS 기반 학교 온라인 교무실 대시보드 |
 | **📊 학술 연구 · 교원 연수 자동화** | 다라운드 전문가 델파이 합의·통계(CVR·IQR) 조사 시스템 · Workshop-as-Code(OOXML 모핑 PPT + GAS 라이브 연수 플랫폼) 블루프린트 |
+| **🌏 지역 통계 시뮬레이션 · 한국 설화 3D** | 경상북도 22개 시·군 10,417명 출생 통계·854개 실존 학교 생애 교육 시뮬레이션 · 한국 설화 3D 탐험 게임(버들잎 도령) · 도깨비 식당 3D 오프라인 체험판 |
 | **🧠 전용 AI 에이전트 스킬 생태계** | 교육학 논문 15-에이전트 · HWP/HWPX 공공·모던 문서 엔진 · 키노트 모핑 PPT CLI · PRE-FLIGHT Go/No-Go 감사기 · 마중물 질문·문해력 교재·연수 DOCX 빌더 |
 
 ---

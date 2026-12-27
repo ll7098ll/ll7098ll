@@ -10,7 +10,7 @@
 
   <!-- Editorial Header -->
   <text x="36" y="46" fill="#F0F6FC" font-size="20" font-weight="800" letter-spacing="-0.4" class="f-sans">전체 프로젝트 인덱스</text>
-  <text x="36" y="69" fill="#8B949E" font-size="12.5" font-weight="500" class="f-sans">공개 프로젝트 25개 (GitHub Pages 라이브 웹 앱 19개) · 비공개 연구 및 에이전트 스킬 15개</text>
+  <text x="36" y="69" fill="#8B949E" font-size="12.5" font-weight="500" class="f-sans">공개 프로젝트 26개 (GitHub Pages 라이브 웹 앱 20개) · 비공개 연구 및 에이전트 스킬 18개</text>
 
   <!-- Minimal Legend -->
   <circle cx="944" cy="48" r="3.6" fill="#3FB950"/>
@@ -90,29 +90,33 @@
   <line x1="590" y1="104" x2="590" y2="480" stroke="#252D38" stroke-width="1"/>
   <g transform="translate(604, 0)">
     <text x="0" y="114" fill="#E3B341" font-size="11" font-weight="800" class="f-mono">03</text>
-    <text x="256" y="114" text-anchor="end" fill="#6E7681" font-size="11" font-weight="700" class="f-mono">4 repos</text>
+    <text x="256" y="114" text-anchor="end" fill="#6E7681" font-size="11" font-weight="700" class="f-mono">5 repos</text>
     <text x="0" y="138" fill="#F0F6FC" font-size="15.5" font-weight="800" class="f-sans">체험형 시뮬레이션 · 게임</text>
     <line x1="0" y1="150" x2="256" y2="150" stroke="#D29922" stroke-width="1.6"/>
     <circle cx="4" cy="171" r="3.2" fill="#D29922"/>
-    <text x="15" y="174.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">stock-school</text>
-    <text x="15" y="188.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">뉴스 분석·모의 매매 금융 시뮬레이터</text>
+    <text x="15" y="174.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">climate-expedition</text>
+    <text x="15" y="188.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">세계 10개 지역 3D 기후 게임·6차시</text>
     <line x1="0" y1="194" x2="256" y2="194" stroke="#212833" stroke-width="1"/>
     <circle cx="4" cy="211" r="3.2" fill="#D29922"/>
-    <text x="15" y="214.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">Safety-Craft</text>
-    <text x="15" y="228.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">3D 복셀 초등 캠핑 안전 서바이벌</text>
+    <text x="15" y="214.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">stock-school</text>
+    <text x="15" y="228.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">뉴스 분석·모의 매매 금융 시뮬레이터</text>
     <line x1="0" y1="234" x2="256" y2="234" stroke="#212833" stroke-width="1"/>
     <circle cx="4" cy="251" r="3.2" fill="#D29922"/>
-    <text x="15" y="254.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">seabom-patrol</text>
-    <text x="15" y="268.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">지역 데이터 지도 순찰차 배치 토의</text>
+    <text x="15" y="254.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">Safety-Craft</text>
+    <text x="15" y="268.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">3D 복셀 초등 캠핑 안전 서바이벌</text>
     <line x1="0" y1="274" x2="256" y2="274" stroke="#212833" stroke-width="1"/>
     <circle cx="4" cy="291" r="3.2" fill="#D29922"/>
-    <text x="15" y="294.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">lol-manager</text>
-    <text x="15" y="308.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">LCK 구단 운영·밴픽 매치 엔진</text>
+    <text x="15" y="294.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">seabom-patrol</text>
+    <text x="15" y="308.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">지역 데이터 지도 순찰차 배치 토의</text>
+    <line x1="0" y1="314" x2="256" y2="314" stroke="#212833" stroke-width="1"/>
+    <circle cx="4" cy="331" r="3.2" fill="#D29922"/>
+    <text x="15" y="334.5" fill="#F0F6FC" font-size="11.8" font-weight="700" class="f-mono">lol-manager</text>
+    <text x="15" y="348.5" fill="#8B949E" font-size="10.4" font-weight="500" class="f-sans">LCK 구단 운영·밴픽 매치 엔진</text>
 
-    <line x1="0" y1="336" x2="256" y2="336" stroke="#252D38" stroke-width="1"/>
-    <text x="0" y="362" fill="#E3B341" font-size="10.8" font-weight="700" class="f-sans">4개 프로젝트 모두 라이브 배포</text>
-    <text x="0" y="382" fill="#8B949E" font-size="10.8" font-weight="500" class="f-sans">금융 · 안전 · 사회 · 전략 의사결정을</text>
-    <text x="0" y="399" fill="#8B949E" font-size="10.8" font-weight="500" class="f-sans">수업과 플레이 속에서 직접 체험합니다.</text>
+    <line x1="0" y1="376" x2="256" y2="376" stroke="#252D38" stroke-width="1"/>
+    <text x="0" y="402" fill="#E3B341" font-size="10.8" font-weight="700" class="f-sans">5개 프로젝트 모두 라이브 배포</text>
+    <text x="0" y="422" fill="#8B949E" font-size="10.8" font-weight="500" class="f-sans">기후 · 금융 · 안전 · 사회 · 전략을</text>
+    <text x="0" y="439" fill="#8B949E" font-size="10.8" font-weight="500" class="f-sans">수업과 플레이 속에서 직접 체험합니다.</text>
   </g>
   <line x1="874" y1="104" x2="874" y2="480" stroke="#252D38" stroke-width="1"/>
   <g transform="translate(888, 0)">
