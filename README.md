@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Curriculum & Classroom](https://img.shields.io/badge/📚_교육과정·문해력·교실-8_Projects-2563EB?style=for-the-badge)](#-교육과정--문해력--교실-플랫폼)
+[![Curriculum & Classroom](https://img.shields.io/badge/📚_교육과정·문해력·교실-9_Projects-2563EB?style=for-the-badge)](#-교육과정--문해력--교실-플랫폼)
 [![3D Virtual Labs](https://img.shields.io/badge/🧪_3D_과학·지리_실험실-6_Projects-059669?style=for-the-badge)](#-3d-과학--지리-인터랙티브-실험실)
 [![Simulations & Games](https://img.shields.io/badge/🎮_체험형_시뮬레이션-5_Projects-D97706?style=for-the-badge)](#-체험형-시뮬레이션--사회--에듀게임)
 [![AI & Data Tools](https://img.shields.io/badge/🤖_AI·데이터·창작·개발-7_Projects-4F46E5?style=for-the-badge)](#-ai-에이전트--데이터--창작--개발-도구)
@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <sub>🚀 카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 🌍 <a href="https://ll7098ll.github.io/climate-expedition/"><b>climate-expedition ↗</b></a> · 📡 <a href="https://ll7098ll.github.io/k-epass/"><b>k-epass ↗</b></a> · 🗂️ <a href="https://ll7098ll.github.io/literacy-atlas/"><b>literacy-atlas ↗</b></a> · 🧭 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 📘 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
+  <sub>🚀 카드를 클릭하면 라이브 웹 앱 또는 저장소로 바로 이동합니다 · 📝 <a href="https://github.com/ll7098ll/neis-spell-checker/releases/latest"><b>neis-spell-checker ↗</b></a> · 🌍 <a href="https://ll7098ll.github.io/climate-expedition/"><b>climate-expedition ↗</b></a> · 📡 <a href="https://ll7098ll.github.io/k-epass/"><b>k-epass ↗</b></a> · 🗂️ <a href="https://ll7098ll.github.io/literacy-atlas/"><b>literacy-atlas ↗</b></a> · 🧭 <a href="https://ll7098ll.github.io/math-learning-atlas-kr/"><b>math-learning-atlas-kr ↗</b></a> · 📘 <a href="https://ll7098ll.github.io/literacy-textbook/"><b>literacy-textbook ↗</b></a></sub>
 </p>
 
 ---
@@ -53,13 +53,14 @@
 
 ---
 
-## 📂 전체 공개 프로젝트 카탈로그 (26 Public Projects)
+## 📂 전체 공개 프로젝트 카탈로그 (27 Public Projects)
 
 ### 📚 교육과정 · 문해력 · 교실 플랫폼
 
 | 프로젝트 | 핵심 내용 | 스택 · 특징 |
 | :--- | :--- | :--- |
 | 🗓️ [**jjabom**](https://github.com/ll7098ll/jjabom) | 초등학교 학사일정 · 교과 시수 · 학교자율시간 · 전담시간표 편성 브라우저 앱 (한글·엑셀·ZIP 출력) · [**라이브 앱 ↗**](https://ll7098ll.github.io/jjabom/) | ![Export](https://img.shields.io/badge/Export-HWPX_%2B_XLSX-A32A53?style=flat-square) |
+| 📝 [**neis-spell-checker**](https://github.com/ll7098ll/neis-spell-checker) | Windows용 학교생활기록부 오탈자·기재요령 100% 오프라인 점검기 — 격리 한글 병렬 검사 · UI2 원문 검토 · 한글 수정표시 HWPX·Excel 출력 · [**Windows EXE ↗**](https://github.com/ll7098ll/neis-spell-checker/releases/latest) | ![Offline](https://img.shields.io/badge/PySide6-HWPX_수정표시-006D65?style=flat-square) |
 | 📖 [**read-x**](https://github.com/ll7098ll/read-x) | 초등 1~6학년 문해력 코스웨어 — 진단 · 읽기 294편(사고구술 시범 개편) · 실데이터 리포트 · 모의고사 12종 · 쓰기 · 교사 검토 · 학원 운영 통합 · [**체험판 ↗**](https://ll7098ll.github.io/read-x/) · [**서비스 ↗**](https://read-x.web.app) | ![Courseware](https://img.shields.io/badge/Courseware-초1~6-2563EB?style=flat-square) |
 | 🗂️ [**literacy-atlas**](https://github.com/ll7098ll/literacy-atlas) | 2022 개정 초·중·고 국어과 성취기준 257개 교사용 해설 · 사고 기능 36개 · 갈래별 예문 30편 문해력 도감 (v2.0.0 오프라인 ZIP) · [**라이브 앱 ↗**](https://ll7098ll.github.io/literacy-atlas/) | ![Curriculum](https://img.shields.io/badge/2022_국어-257_성취기준-1D4ED8?style=flat-square) |
 | 💬 [**edu-chat**](https://github.com/ll7098ll/edu-chat) | 6자리 코드·QR로 즉시 입장하는 소크라테스식 AI 튜터(Firebase AI Logic) 기반 초·중등 수업용 실시간 채팅 플랫폼 | ![AI Chat](https://img.shields.io/badge/AI_Tutor-React_19-0284C7?style=flat-square) |
@@ -105,13 +106,14 @@
 
 ## 🔒 비공개 연구 · 현장 운영 & 에이전트 스킬 랩 (18 Private Repos)
 
-공개 프로젝트 외에도 학교 현장 실무, 학술 연구, 지역 통계·설화 3D 시뮬레이션, AI 코딩 에이전트 자동화를 위한 내부 시스템을 지속 연구·운영하고 있습니다.
+공개 프로젝트 외에도 학교 현장 실무, 학술 연구, 지역 통계·설화 3D 시뮬레이션, UI/UX 디자인 레퍼런스, AI 코딩 에이전트 자동화를 위한 내부 시스템을 지속 연구·운영하고 있습니다.
 
 | 연구 영역 | 주요 구축 시스템 |
 | :--- | :--- |
-| **🏫 학교 현장 · IB PYP 플랫폼** | IB PYP 7단계 UOI 탐구 단원 플래너 · AI 학습지 파싱 통지표 생성기 · 초등 학급 경영 LMS · GAS 기반 학교 온라인 교무실 대시보드 |
+| **🏫 학교 현장 · IB PYP 플랫폼** | IB PYP 7단계 UOI 탐구 단원 플래너 · AI 학습지 파싱 통지표 생성기 · 초등 학급 경영 LMS · GAS 기반 학교 온라인 교무실 대시보드(v2.1.0) |
 | **📊 학술 연구 · 교원 연수 자동화** | 다라운드 전문가 델파이 합의·통계(CVR·IQR) 조사 시스템 · Workshop-as-Code(OOXML 모핑 PPT + GAS 라이브 연수 플랫폼) 블루프린트 |
 | **🌏 지역 통계 시뮬레이션 · 한국 설화 3D** | 경상북도 22개 시·군 10,417명 출생 통계·854개 실존 학교 생애 교육 시뮬레이션 · 한국 설화 3D 탐험 게임(버들잎 도령) · 도깨비 식당 3D 오프라인 체험판 |
+| **🎨 UI/UX 디자인 레퍼런스 스튜디오** | 디자인 레퍼런스 147건·382개 장면·디자인 해설 4편·비교 연습 40편·AI 요청문 Markdown 편집 통합 도구(UI WHY) |
 | **🧠 전용 AI 에이전트 스킬 생태계** | 교육학 논문 15-에이전트 · HWP/HWPX 공공·모던 문서 엔진 · 키노트 모핑 PPT CLI · PRE-FLIGHT Go/No-Go 감사기 · 마중물 질문·문해력 교재·연수 DOCX 빌더 |
 
 ---
